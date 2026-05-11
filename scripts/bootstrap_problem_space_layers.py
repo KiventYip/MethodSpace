@@ -22,7 +22,7 @@ SLUGS = [
 ]
 
 DATA_GEOMETRY = """---
-title: 数据几何（{slug}）
+title: Data geometry ({slug})
 problem_space: {slug}
 data_geometry: []
 constraints: []
@@ -31,22 +31,22 @@ candidate_methods: []
 roles:
   - domain-scientist
 type: data-definition
-summary: 问题空间下的数据几何与表示假设切片（与概述页互链）。
+summary: Data geometry and representation assumptions for this problem space (cross-links to overview).
 evidence_links: []
 ---
 
-# 数据几何（{slug}）
+# Data geometry ({slug})
 
-本页为 **数据结构 / 表示假设** 的机器可读枢纽；叙事性说明见同目录 [概述](index.md) 中的「数据结构特征」。
+This page is the **machine-readable hub for data structure / representation assumptions**; narrative detail lives under “Data structure” in the [overview](index.md) for this slug.
 
-## 与全局本体
+## Global ontology
 
-- [标签与切面](../../ontology/tags-and-facets.md)  
-- [概念地图](../../ontology/conceptual-map.md)
+- [Tags and facets](../../ontology/tags-and-facets.md)  
+- [Conceptual map](../../ontology/conceptual-map.md)
 """
 
 CONSTRAINTS = """---
-title: 工程约束（{slug}）
+title: Engineering constraints ({slug})
 problem_space: {slug}
 data_geometry: []
 constraints:
@@ -56,17 +56,17 @@ candidate_methods: []
 roles:
   - systems-engineer
 type: system-design
-summary: 本问题族常见硬约束入口，详细约束语言见 engineering-constraints/。
+summary: Entry point for hard constraints common to this family; full constraint language lives under engineering-constraints/.
 evidence_links: []
 ---
 
-# 工程约束（{slug}）
+# Engineering constraints ({slug})
 
-概述中的约束摘要见 [概述](index.md)。横切 **部署与资源** 约束见 [工程约束索引](../../engineering-constraints/index.md) 与 [验证与闭环](../../validation/index.md)。
+Constraint summaries appear in the [overview](index.md). Cross-cutting **deployment and resource** constraints: [Engineering constraints index](../../engineering-constraints/index.md) and [Validation](../../validation/index.md).
 """
 
 EVIDENCE = """---
-title: 可执行证据（{slug}）
+title: Executable evidence ({slug})
 problem_space: {slug}
 data_geometry: []
 constraints: []
@@ -75,19 +75,19 @@ candidate_methods: []
 roles:
   - data-scientist
 type: benchmark
-summary: 链接到仓库内 examples / benchmarks / experiments / notebooks 的最小证据集。
+summary: Minimal links to examples, benchmarks, experiments, and notebooks in this repository.
 evidence_links:
   - examples/README
 ---
 
-# 可执行证据（{slug}）
+# Executable evidence ({slug})
 
-- 仓库 [`examples/`](https://github.com/your-org/MethodSpace/tree/main/examples)  
+- Repository [`examples/`](https://github.com/your-org/MethodSpace/tree/main/examples)  
 - [`benchmarks/`](https://github.com/your-org/MethodSpace/tree/main/benchmarks)  
 - [`experiments/`](https://github.com/your-org/MethodSpace/tree/main/experiments)  
 - [`notebooks/`](https://github.com/your-org/MethodSpace/tree/main/notebooks)
 
-具体路径以各问题 [概述](index.md) 内「配套可执行验证」为准。
+Concrete paths follow each problem [overview](index.md) under “Executable validation.”
 """
 
 

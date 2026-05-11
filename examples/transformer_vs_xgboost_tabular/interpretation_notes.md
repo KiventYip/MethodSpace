@@ -1,17 +1,17 @@
-# 解释说明
+# Interpretation notes
 
-## 对照意图
+## Comparison intent
 
-- **XGBoost / GBRT**：在 IID 表格上通常是 **峰值精度** 与 **调参性价比** 的参照物。  
-- **特征维当 token 的微型 Transformer**：仅用于 **概念验证**——展示「把表格硬塞进 Transformer」在中小数据上未必赢树模型。
+- **XGBoost / GBRT**: often the **peak accuracy** and **tuning-efficiency** reference on IID tabular data.  
+- **Tiny feature-as-token Transformer**: **proof of concept** only—shows that “shoving a table into a Transformer” does not automatically beat tree models on modest data.
 
-## 如何读结果
+## How to read results
 
-- 若 `tiny_feature_transformer` 的 `val_acc` 低于 `xgboost`：符合 [Transformer 方法页](../../docs/methods/deep-learning/transformer.md) 中对 **小表格** 的陈述。  
-- 若偶然反超：检查随机种子、训练轮数与隐藏维度；单次结果不是世界观。
+- If `tiny_feature_transformer` `val_acc` is below `xgboost`: aligns with the [Transformer method page](../../docs/methods/deep-learning/transformer.md) guidance on **small tables**.  
+- If it occasionally wins: check seeds, epochs, and hidden width; a single run is not a worldview.
 
-## 链接
+## Links
 
 - [Transformer](../../docs/methods/deep-learning/transformer.md)  
-- [梯度提升](../../docs/methods/classical/gradient-boosting.md)  
-- [失败：过拟合小数据](../../docs/failure-cases/overfitting-small-data.md)
+- [Gradient boosting](../../docs/methods/classical/gradient-boosting.md)  
+- [Failure: overfitting small data](../../docs/failure-cases/overfitting-small-data.md)

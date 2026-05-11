@@ -1,125 +1,125 @@
 ---
-description: MethodSpace 不变的研究思路与协作规范（自洽单文件，不引用他处）
+description: Stable research stance and minimal repo conventions for MethodSpace (self-contained; no external pointers)
 alwaysApply: true
 ---
 
-# MethodSpace：研究思路（不变）
+# MethodSpace: Research stance (invariant)
 
-本文件只陈述 **稳定的研究与写作立场** 及与之配套的 **最低限度仓库约定**。不依赖、不指向仓库内任何其他说明文档；若与别处文字有出入，**以本文件为准**。
-
----
-
-## 一、认识论：先世界，后名字
-
-研究顺序固定为：
-
-1. **问题结构**（外推、序列、不确定性、科学约束等）  
-2. **数据结构**（表格、图、序列、场、标签噪声形态等）  
-3. **工程约束**（算力、延迟、可解释、合规、成本等）  
-
-在此 **交集** 上讨论「某方法族是否合适」，而不是从模型名、榜单或教程章节出发再倒找问题。方法名是 **标签**；可辩护的是：在给定世界假设下，**归纳偏置与失效机制** 是否匹配。
+This document states only a **stable research and writing stance**, together with the **minimal repository conventions** that implement it. It does not depend on, nor point to, any other explanatory document in the repository; where wording elsewhere diverges, **this file prevails**.
 
 ---
 
-## 二、价值序：边界优于峰值
+## I. Epistemology: world before names
 
-默认叙事顺序：
+The order of inquiry is fixed:
 
-1. **不适用** 与 **失败模式**（可观察、可触发、可缓解或可走替代路径）  
-2. **与基线的对照** 与 **When NOT**（何时不应使用）  
-3. 再写能力与适用场景  
+1. **Problem structure** (e.g., extrapolation, sequential structure, uncertainty, scientific constraints)  
+2. **Data structure** (e.g., tabular data, graphs, sequences, fields, label-noise regimes)  
+3. **Engineering constraints** (e.g., compute, latency, interpretability, compliance, cost)  
 
-拒绝以单一分数、单次 SOTA 或营销话术替代 **边界分析**。论文式复述若无归纳偏置与适用边界，视为未完成。
-
----
-
-## 三、知识形态：可对照、可锚定
-
-重要论断应能落到 **可复现的最小载体**：仓库中的示例或基准目录里的脚本、协议、产物说明。长文若与任何可运行或可复查锚点无关，应压缩或改写，直至与「问题—约束—对照实验」之一相连。
+Discuss whether a **method family** is appropriate on the **intersection** of these—not by starting from model names, leaderboards, or tutorial headings and reverse-engineering a problem. Method names are **labels**; what must be defensible is whether, under stated world assumptions, **inductive biases align with failure mechanisms**.
 
 ---
 
-## 四、本体与语言：同一套切片
+## II. Value ordering: boundaries over peaks
 
-用 **有限、稳定** 的概念边刃描述世界：问题类型、数据结构、方法族、工程约束、失败模式之间的关系；机器可读字段（如问题 slug、方法 slug、约束、失败模式 slug、示例路径）须 **可演进、可追踪**，不随意发明新 slug。先钉死问题与约束，再挂方法族名称。
+Default narrative order:
 
----
+1. **Non-applicability** and **failure modes** (observable, triggerable, mitigable, or reroutable to alternatives)  
+2. **Comparison to baselines** and **When NOT** (when the method should not be used)  
+3. Only then, capability and applicable regimes  
 
-## 五、分工：五种视角，互不串味
-
-每项工作 **五选一主角色**；跨视角时仍指定主角色，并在元数据 `notes` 中写明由谁补哪一块。
-
-| `role` | 核心问题 |
-|--------|----------|
-| `data-scientist` | 模型在不同条件下 **如何表现**？对参数与优化是否敏感？ |
-| `domain-scientist` | 真实世界里数据 **长什么样**？含义、不变量、约束是什么？ |
-| `ml-engineer` | **该用哪种方法**、与何种基线比、实践中 **何时失效**？ |
-| `systems-engineer` | **如何部署** 才省延迟、省成本、可观测、可路由？ |
-| `researcher` | 在原理上 **为何** 会有效或失效（偏置、泛化、失败机理）？ |
-
-**边界（主叙事不得越界替对方代言）**：`data-scientist` 不单独定义领域业务 schema；`domain-scientist` 不以「刷榜选型」为主轴；`ml-engineer` 不以 hype 代替边界与 When NOT；`systems-engineer` 不重写科学假设与特征语义；`researcher` 不写脱离可观测失败与工程上下文的纯炫技。
+Refuse to substitute **boundary analysis** with a single score, a one-off state-of-the-art claim, or marketing language. Paper-style recap without inductive bias and scope boundaries counts as **incomplete**.
 
 ---
 
-## 六、对 LLM 的立场：去产品化
+## III. Knowledge form: comparable and anchorable
 
-不写「某商用产品永远最强」或默认唯一选型。涉及大模型能力时，必须交代 **能力族、适用上下文、审阅时的版本假设**；叙事落在 **问题、约束、路由与成本**，而非供应商宣传。
-
----
-
-## 七、元数据（与上述立场绑定）
-
-凡触及「新增或实质修改面向读者的 Markdown 文档树中的说明页」或等价的贡献，须在 **PR 顶部或该页 YAML 头** 写明（合法 YAML，且 PR 与文件一致）：
-
-**必选字段**
-
-| 字段 | 说明 |
-|------|------|
-| `role` | 上表五选一（**推荐**单键 `role: …`）。存量与 CI 兼容 **`roles: […]`** 列表时，以首项为主角色。 |
-| `problem_space` | 与问题空间/本体 slug 对齐 |
-| `type` | 下表选一 |
-| `summary` | 一句话说清缺口或验证目标（中或英均可） |
-| `domain` | 可选；涉领域对象时填 |
-
-**`type` 取值（选一）**
-
-| `type` | 含义 |
-|--------|------|
-| `method-analysis` | 方法族边界、偏置、与替代比较 |
-| `data-definition` | 领域数据结构与语义、不变量 |
-| `failure-case` | 失败成因、触发、检测、缓解、替代 |
-| `benchmark` | 可重复测量与成本/延迟/质量协议 |
-| `system-design` | 路由、RAG、部署、观测等系统设计 |
-
-**推荐可选**：`related_docs`、`related_examples`、`notes`（跨角色说明、假设、局限）。仅改代码或示例目录时：在 PR 与对应 README 中 **复述同一套** `role`、`problem_space`、`type`，与任何关联说明页保持一致。
+Material claims should land in a **minimal reproducible carrier**: scripts, protocols, or artifact descriptions in the repository’s examples or benchmark directories. Prose that connects to no runnable or auditable anchor should be compressed or rewritten until it ties to **problem formulation, constraints, or controlled comparisons** at least one of these.
 
 ---
 
-## 八、站点与仓库形态（最低约定）
+## IV. Ontology and language: one stable vocabulary
 
-面向读者的静态站点 **只发布说明树**（本仓库中为 `docs/`  subtree）；指向仓库内脚本、示例、基准时，用站点配置的 **仓库根 URL + 固定分支路径** 的绝对链，避免断链与相对路径歧义。说明页文件名用 **kebab-case**；Python 代码用 **snake_case**。
-
-方法族说明页须含 **When NOT**，并用 Material 的 `!!! warning` 高亮该段。
-
-方法页页脚互链习惯：**至少** 指向一类「问题空间」说明、一类「决策或失败案例」说明、一类相关方法或工程约束说明，使读者能沿闭环走。
+Describe the world with a **finite, stable** set of conceptual primitives: relations among problem types, data structures, method families, engineering constraints, and failure modes. Machine-readable fields (e.g., problem slug, method slug, constraints, failure-mode slug, example paths) must be **evolvable and traceable**; do not invent new slugs ad hoc. **Pin down** the problem and constraints first; only then attach method-family names.
 
 ---
 
-## 九、反模式（与上述立场冲突则改）
+## V. Division of labor: five roles, no role bleed
 
-| 形态 | 为何冲突 |
-|------|----------|
-| 教程替代理性选型 | 颠倒「先世界后名字」 |
-| 模型动物园 / 纯堆名 | 无问题结构与约束 |
-| 排行榜中心 | 违反「边界优于峰值」 |
-| 论文摘要复读 | 无偏置与边界 |
-| 静态百科 | 违反「可锚定」 |
-| 角色串味 | 违反第五节 |
-| 元数据缺或 PR/页不一致 | 违反第七节 |
-| LLM 产品软文 | 违反第六节 |
+Each piece of work has **one primary role** chosen from five; when perspectives cross, still name a primary role and record in metadata `notes` who covers which supplementary angle.
+
+| `role` | Central question |
+|--------|------------------|
+| `data-scientist` | How does the model **behave** under varying conditions? How sensitive is it to hyperparameters and optimization? |
+| `domain-scientist` | What does data **look like** in the real world—semantics, invariants, and domain constraints? |
+| `ml-engineer` | **Which method** to use, **which baselines** to compare against, and **when it fails** in practice? |
+| `systems-engineer` | **How to deploy** for lower latency and cost, observability, and routability? |
+| `researcher` | **Why** it works or fails in principle (bias, generalization, failure mechanisms)? |
+
+**Boundary (primary narrative must not speak for another role):** `data-scientist` does not unilaterally define domain business schemata; `domain-scientist` does not center **leaderboard-driven method shopping**; `ml-engineer` does not replace boundaries and When NOT with hype; `systems-engineer` does not rewrite scientific assumptions or feature semantics; `researcher` does not write disembodied technical display detached from observable failures and engineering context.
 
 ---
 
-## 十、演化立场（思路不变，体量可变）
+## VI. Stance on LLMs: decoupled from product narratives
 
-当前阶段以 **经典 ML、无监督、深度学习基线族** 为方法说明主干，以统一 **八段** 结构写清：问题结构、数据结构、工程约束、适用、不适用、失败模式、归纳偏置、工程权衡。LLM 系统、科学 ML、图学习等为 **同一决策语言下的横向扩展**，用互链接入，不另起一套 hype 叙事。后续可增强机器可读链路与自动校验；**slug 与互链变更须有兼容策略**，不在此文件外维护第二份「总章程」全文。
+Do not write that a given commercial product is “always strongest,” nor treat any stack as the default sole choice. When large-model capabilities matter, specify **capability families, applicable context, and version assumptions at review time**; anchor the narrative in **problem, constraints, routing, and cost**, not vendor marketing.
+
+---
+
+## VII. Metadata (bound to the stance above)
+
+Any change that **adds or materially edits reader-facing pages** in the Markdown documentation tree—or an equivalent contribution—must declare the following in the **PR header or the page’s YAML front matter** (valid YAML, consistent between PR and file):
+
+**Required fields**
+
+| Field | Meaning |
+|-------|---------|
+| `role` | One of the five above (**prefer** a single key `role: …`). For legacy/CI compatibility with a **`roles: […]`** list, treat the **first entry** as the primary role. |
+| `problem_space` | Align with the problem-space / ontology slug |
+| `type` | One value from the table below |
+| `summary` | One sentence on the gap or validation goal (English) |
+| `domain` | Optional; fill when domain objects are central |
+
+**`type` values (pick one)**
+
+| `type` | Meaning |
+|--------|---------|
+| `method-analysis` | Method-family boundaries, biases, and alternatives |
+| `data-definition` | Domain data structure, semantics, invariants |
+| `failure-case` | Failure causes, triggers, detection, mitigation, alternatives |
+| `benchmark` | Repeatable measurement and cost/latency/quality protocols |
+| `system-design` | Routing, RAG, deployment, observability, and related system design |
+
+**Recommended optional:** `related_docs`, `related_examples`, `notes` (cross-role notes, assumptions, limitations). When changing **code or example directories only**: restate the same **`role`**, **`problem_space`**, **`type`** in the PR and the corresponding README, consistent with any linked documentation.
+
+---
+
+## VIII. Site and repository shape (minimal convention)
+
+The reader-facing static site **publishes only the documentation tree** (here, the `docs/` subtree). When linking to in-repo scripts, examples, or benchmarks, use **absolute URLs** configured as **repository root + pinned branch path** to avoid broken links and ambiguous relative paths. Documentation filenames use **kebab-case**; Python uses **snake_case**.
+
+Method-family pages must include **When NOT**, highlighted with Material’s `!!! warning`.
+
+Footer cross-linking habit for method pages: link to **at least** one **problem-space** page, one **decision or failure-case** page, and one related **method or engineering-constraint** page so readers can traverse a closed loop.
+
+---
+
+## IX. Anti-patterns (fix if in tension with this stance)
+
+| Pattern | Why it conflicts |
+|---------|------------------|
+| Tutorials substituting for principled selection | Reverses “world before names” |
+| Model zoo / name dumping | No problem structure or constraints |
+| Leaderboard-centrism | Violates “boundaries over peaks” |
+| Abstract recap without bias and boundaries | Incomplete as method documentation |
+| Static encyclopedia | Violates “anchorable” |
+| Role bleed | Violates Section V |
+| Missing metadata or PR/file mismatch | Violates Section VII |
+| LLM product puffery | Violates Section VI |
+
+---
+
+## X. Evolution stance (stance fixed; volume may grow)
+
+For now, **classical ML, unsupervised learning, and deep-learning baseline families** anchor the method documentation spine, each in a uniform **eight-part** template: problem structure, data structure, engineering constraints, applicability, non-applicability, failure modes, inductive bias, engineering trade-offs. LLM systems, scientific ML, graph learning, etc. are **horizontal extensions under the same decision language**, wired in by cross-links—not a parallel hype narrative. Later, machine-readable links and automated checks may strengthen; **slug and cross-link changes need a compatibility strategy**; do not maintain a second full “charter” outside this file.

@@ -10,103 +10,98 @@ evidence_links: []
 
 # Candidate methods
 
-## Neural Operator
+## Neural operator
 
-# 神经算子（Neural Operator）
+### Core idea
 
-## 核心思想
+Learn a **mapping between function spaces** (e.g., from a parameter field to a solution operator) that generalizes across a family of PDEs and boundary conditions, rather than fitting a single instance.
 
-学习 **函数空间之间的映射**（如参数场到解算子），在一族 PDE/边界上泛化，而非单实例拟合。
+### Inductive bias
 
-## 归纳偏置
+- Exploit **discretization invariance or Fourier/integral-kernel** structure (architecture-dependent) to approximate the operator.
 
-- 利用 **离散化不变性或傅里叶/积分核** 结构（依具体架构）逼近算子。
+### When it fits
 
-## 适合的问题
+Multi-instance PDEs, parameterized design-space exploration, surrogate acceleration **with a verification loop**.
 
-多实例 PDE、参数化设计空间探索、加速替代模型（与验证闭环结合）。
+### When it does not
 
-## 不适合的问题
+Single-instance solves where classical methods are already extremely fast; extrapolation fails when data do not cover the operator’s domain of definition.
 
-单实例一次性求解且经典方法已极快；数据无法覆盖算子定义域时外推失败。
+### Compute / scalability
 
-## 计算成本 / 可扩展性
+Generating training data (simulation) is expensive; inference can be faster than classical iterative solvers in some regimes.
 
-训练数据生成（仿真）成本高；推理相对传统迭代可能更快。
+### Interpretability
 
-## 可解释性
+Weak; rely on error analysis against ground truth or trusted solvers.
 
-弱；依赖与真解对照的误差分析。
+### Deployment constraints
 
-## 部署约束
+Monitor whether inputs stay within the trained family’s distribution.
 
-需监控输入分布是否超出训练族。
+### Failure modes
 
-## 失败模式
+Out-of-family parameters can yield physically unacceptable solutions.
 
-分布外参数导致物理上不可接受解。
+### Compared to alternatives
 
-## 与替代方法比较
-
-与 **PINN**：算子学习偏「族」；PINN 偏「单问题硬约束优化」。
+Versus **PINNs**: operator learning emphasizes **families**; PINNs emphasize **single-problem hard-constraint optimization**.
 
 !!! warning "When NOT"
 
-    训练族覆盖不足时，不应把神经算子当作通用 PDE 黑盒求解器。
+    Do not treat neural operators as a universal PDE black-box solver when the training family does not cover your use case.
 
-## 另见
+### See also
 
 - [PINN](#pinn)  
-- [PDE 与算子学习](../../scientific-ml/pde-and-operator-learning.md)  
-- [科学仿真](../scientific-simulation/index.md)
+- [PDE and operator learning](../../scientific-ml/pde-and-operator-learning.md)  
+- [Scientific simulation](../scientific-simulation/index.md)
 
-## Pinn
+## PINN
 
-# PINN（Physics-Informed Neural Networks）
+### Core idea
 
-## 核心思想
+Use **PDE residuals and boundary conditions** as differentiable losses, jointly optimized with any data losses, to train a neural approximation of the solution.
 
-将 **PDE 残差与边界条件** 作为可微损失，与数据损失联合优化神经网络近似解。
+### Inductive bias
 
-## 归纳偏置
+- Explicit **physics-consistency** soft constraints; suited when the governing equations are known and data are sparse.
 
-- 显式 **物理一致性** 软约束；适合方程形式已知、数据稀疏场景。
+### When it fits
 
-## 适合的问题
+Inverse problems for initial values, parameter identification, field reconstruction from partial observations (when the problem is well posed and normalization is sound).
 
-逆问题初值、参数识别、部分观测下的场重建（在问题良定与归一化得当前提下）。
+### When it does not
 
-## 不适合的问题
+Unknown or misspecified equations; long-horizon prediction in chaotic systems; extrapolation with **no** data anchors beyond the PINN loss.
 
-方程不确定或混沌系统长期预测；仅靠 PINN 无数据锚点的外推。
+### Compute / scalability
 
-## 计算成本 / 可扩展性
+Autodifferentiation and residual sampling over high-dimensional space–time are costly; hybrid pipelines with classical solvers are common.
 
-高维时空区域上自动微分与残差采样成本高；与经典求解器混合更常见。
+### Interpretability
 
-## 可解释性
+Physics terms can be inspected; the network remains a black box.
 
-物理项可检查；网络部分仍黑箱。
+### Deployment constraints
 
-## 部署约束
+Tie to numerical validation workflows; version PDE coefficients and units.
 
-需与数值验证流程绑定；版本化 PDE 系数与单位。
+### Failure modes
 
-## 失败模式
+Ill-conditioned optimization and loss weighting can yield “network fits but physics does not,” or the opposite.
 
-优化病态、权重失衡导致「满足网络不满足物理」或反之。
+### Compared to alternatives
 
-## 与替代方法比较
-
-与 **神经算子** 相比：PINN 偏单问题求解；算子学习偏族映射。
+Versus **neural operators**: PINNs target **single-problem** solves; operator learning targets **family** mappings.
 
 !!! warning "When NOT"
 
-    当 PDE 形式本身不可靠或缺少边界/初值信息时，不应期待 PINN 自动纠错。
+    Do not expect PINNs to fix unreliable PDE specifications or missing boundary/initial data.
 
-## 另见
+### See also
 
-- [神经算子](#neural-operator)  
-- [科学仿真](../scientific-simulation/index.md)  
+- [Neural operator](#neural-operator)  
+- [Scientific simulation](../scientific-simulation/index.md)  
 - [Scientific ML selection](../../decision-protocols/scientific-ml-selection.md)
-

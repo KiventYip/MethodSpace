@@ -1,17 +1,17 @@
-# 解释说明（WHY，而非 WHAT）
+# Interpretation notes (why, not what)
 
-## 对照意图
+## Comparison intent
 
-- **SVM**：在小样本、边界相对清晰、特征经缩放后的表格上，最大间隔判别常是强基线。  
-- **XGBoost**：在交互与非线性复杂时往往更高峰值，但需要更多调参与泄漏防护。
+- **SVM**: on small samples with relatively clean margins and scaled features, large-margin classification is often a strong baseline.  
+- **XGBoost**: often higher peak when interactions and nonlinearities matter, but needs more tuning and leak protection.
 
-## 如何读 metrics
+## How to read metrics
 
-- `train_acc >> val_acc`：优先怀疑 **过拟合** 或 **验证过小**；在本玩具数据上也可能因随机性波动。  
-- SVM `linear` vs `rbf`：线性核在近似线性可分且特征已构造好时更稳；RBF 在样本极少时更易过拟合。
+- `train_acc >> val_acc`: suspect **overfitting** or **too-small validation**; toy data can also fluctuate from randomness.  
+- SVM `linear` vs `rbf`: linear kernels are steadier when the problem is nearly linearly separable with good features; RBF can overfit more easily with very few samples.
 
-## 与 MethodSpace 文档的链接
+## Links into MethodSpace
 
-- [SVM 方法页](../../docs/methods/classical/svm.md)  
-- [梯度提升 / XGBoost](../../docs/methods/classical/gradient-boosting.md)  
-- [失败：小数据过拟合](../../docs/failure-cases/overfitting-small-data.md)
+- [SVM method page](../../docs/methods/classical/svm.md)  
+- [Gradient boosting / XGBoost](../../docs/methods/classical/gradient-boosting.md)  
+- [Failure: small-data overfitting](../../docs/failure-cases/overfitting-small-data.md)

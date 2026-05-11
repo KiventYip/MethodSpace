@@ -1,3 +1,3 @@
 # Tools
 
-小型 CLI：数据下载、格式转换等。保持脚本可审计，避免隐式网络副作用。
+Small CLIs for downloads, format conversion, etc. Keep scripts auditable and avoid hidden network side effects.

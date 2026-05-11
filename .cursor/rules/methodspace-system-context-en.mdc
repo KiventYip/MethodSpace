@@ -1,5 +1,5 @@
 ---
-description: Stable research stance and minimal repo conventions for MethodSpace (self-contained; no external pointers)
+description: English copy of MethodSpace system context (optional; same text as methodspace-system-context.mdc with alwaysApply off)
 alwaysApply: false
 ---
 
@@ -78,7 +78,7 @@ Any change that **adds or materially edits reader-facing pages** in the Markdown
 | `role` | One of the five above (**prefer** a single key `role: …`). For legacy/CI compatibility with a **`roles: […]`** list, treat the **first entry** as the primary role. |
 | `problem_space` | Align with the problem-space / ontology slug |
 | `type` | One value from the table below |
-| `summary` | One sentence on the gap or validation goal (Chinese or English) |
+| `summary` | One sentence on the gap or validation goal (English) |
 | `domain` | Optional; fill when domain objects are central |
 
 **`type` values (pick one)**

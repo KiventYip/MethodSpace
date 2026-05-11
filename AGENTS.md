@@ -1,8 +1,9 @@
-# Agent 上下文（MethodSpace）
+# Agent context (MethodSpace)
 
-本仓库的 **不变研究思路与协作规范** 写在 **自洽的 Cursor 规则** 内，不引用其他说明文件：
+The repository’s **stable research stance and collaboration norms** live in a self-contained Cursor rule file; they do not point to other explainer documents:
 
-- 中文（默认启用）：**[`.cursor/rules/methodspace-system-context.mdc`](.cursor/rules/methodspace-system-context.mdc)**
-- 英文（与上条规范等价，供英文工作流与对外复制）：**[`.cursor/rules/methodspace-system-context-en.mdc`](.cursor/rules/methodspace-system-context-en.mdc)**
+- **[`.cursor/rules/methodspace-system-context.mdc`](.cursor/rules/methodspace-system-context.mdc)** (authoritative; English)
 
-在 Cursor 外需要同样上下文时，复制对应语言文件全文即可。
+An optional copy with `alwaysApply: false` is **[`.cursor/rules/methodspace-system-context-en.mdc`](.cursor/rules/methodspace-system-context-en.mdc)** for workflows that import it explicitly.
+
+To reuse the same context outside Cursor, copy the rule file you rely on in full.

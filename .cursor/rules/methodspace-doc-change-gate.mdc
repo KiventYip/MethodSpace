@@ -10,4 +10,4 @@ For substantive edits to matched files: run a **delta** pass using the project s
 
 Also treat edits to `mkdocs.yml` as in scope even if this rule does not auto-attach—invoke the audit when navigation changes.
 
-This gate **does not** replace metadata and role conventions in `.cursor/rules/methodspace-system-context.mdc` (or the equivalent English `.cursor/rules/methodspace-system-context-en.mdc`); it adds an IA and philosophy lens.
+This gate **does not** replace metadata and role conventions in `.cursor/rules/methodspace-system-context.mdc` (optional duplicate: `methodspace-system-context-en.mdc`); it adds an IA and philosophy lens.

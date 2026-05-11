@@ -1,6 +1,6 @@
-# 新示例模板
+# New example template
 
-1. 在 PR 描述或本 README 中粘贴 **贡献元数据 YAML**（`role`、`problem_space`、`type`、`summary` 等），见根目录 [`CONTRIBUTING.md`](../../CONTRIBUTING.md) 第 2 节。  
-2. 填写本 README 顶部表格（对应文档 / 问题空间 / 约束 / 失败自查 / **贡献角色**）。  
-3. 提供 `train.py` / `evaluate.py`（或等价入口）与 `artifacts/` 输出说明。  
-4. 在 `docs/` 相关页脚增加指向本目录的 `repo_url` 链接。
+1. Paste the **contribution metadata YAML** (`role`, `problem_space`, `type`, `summary`, …) in the PR description or at the top of this README; see root [`CONTRIBUTING.md`](../../CONTRIBUTING.md) (section 2).  
+2. Fill in the table at the top of this README (linked docs / problem space / constraints / failure checklist / **contributor role**).  
+3. Provide `train.py` / `evaluate.py` (or equivalent) plus notes for `artifacts/` outputs.  
+4. Add a `repo_url` link to this directory from the relevant `docs/` page footer.

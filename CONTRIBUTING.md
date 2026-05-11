@@ -1,128 +1,128 @@
-# 贡献指南
+# Contributing
 
-MethodSpace **不是**模型仓库或教程站，而是面向 **问题→方法映射、工程约束、数据结构、失败分析、成本–性能权衡** 的结构化知识系统。因此，每一项贡献都必须是 **角色自觉（role-aware）** 与 **结构自觉（structure-aware）** 的：先声明角色与贡献类型，再写内容。
-
----
-
-## 1. 必须声明的贡献者角色（五选一）
-
-每个 PR、以及新增或实质性修改的 `docs/**/*.md` 页，**必须**显式声明下列 **唯一** 角色：
-
-| `role` 取值 | 职责焦点 | 核心问题 |
-|-------------|----------|----------|
-| `data-scientist` | 模型在不同条件下的行为、参数敏感性、训练稳定性、优化动态 | **模型表现得怎样？** |
-| `domain-scientist` | 真实世界数据结构、特征的物理含义、领域对象表示、不变量与约束 | **数据在现实中长什么样？** |
-| `ml-engineer` | 方法选型、性能权衡、基线对照、实践中的失效条件 | **该用哪种方法、为什么？** |
-| `systems-engineer` | 延迟、成本、部署约束、路由与推理优化、SLO | **如何高效、可运维地落地？** |
-| `researcher` | 归纳偏置、理论化解释、失败机理、泛化行为 | **方法在原理上为何有效或失效？** |
-
-### 1.1 各角色**不做**的事（边界）
-
-- **`data-scientist`**：不单独定义领域数据结构或业务规则；可与 `domain-scientist` 协作，由对方提供数据契约。  
-- **`domain-scientist`**：不写「该用哪个 SOTA 模型」的选型结论为主叙事；聚焦表示与约束，引用 `ml-engineer` / `decision-guides`。  
-- **`ml-engineer`**：不以排行榜 hype 代替边界分析；必须写清基线与 **When NOT**。  
-- **`systems-engineer`**：不重新定义科学假设或领域特征语义；与 `domain-scientist` / `researcher` 文档互链。  
-- **`researcher`**：避免脱离工程上下文的纯数学炫技；结论应能落到可检测现象或各问题空间下的 `failure-regions/`（全局索引见 `failure-cases/index.md`）。
-
-若一项工作跨角色，仍须 **指定主角色**，并在正文或 `notes` 字段说明需其他角色补充的部分。
+MethodSpace is **not** a model zoo or tutorial hub; it is structured knowledge for **problem→method mapping, engineering constraints, data structure, failure analysis, and cost–performance trade-offs**. Every contribution must be **role-aware** and **structure-aware**: declare role and contribution type first, then write content.
 
 ---
 
-## 2. 必须的贡献元数据（YAML）
+## 1. Contributor role (pick exactly one)
 
-每一项贡献（PR 描述顶部 **或** 所改文档的 Markdown front matter）**必须**包含以下字段（合法 YAML，可复制模板）：
+Each PR and each new or materially edited `docs/**/*.md` page **must** declare exactly **one** primary role:
+
+| `role` | Focus | Central question |
+|--------|--------|------------------|
+| `data-scientist` | Behavior under varying conditions, hyperparameter sensitivity, training stability, optimization dynamics | **How does the model behave?** |
+| `domain-scientist` | Real-world data structure, physical meaning of features, domain objects, invariants, constraints | **What does data look like in the wild?** |
+| `ml-engineer` | Method choice, performance trade-offs, baselines, practical failure modes | **Which method and why?** |
+| `systems-engineer` | Latency, cost, deployment constraints, routing and inference optimization, SLOs | **How do we ship and operate it?** |
+| `researcher` | Inductive bias, explanatory framing, failure mechanisms, generalization | **Why does it work or fail in principle?** |
+
+### 1.1 What each role does **not** do (boundaries)
+
+- **`data-scientist`**: Does not unilaterally define domain schemas or business rules; pair with `domain-scientist` for data contracts.  
+- **`domain-scientist`**: Does not lead with “which SOTA model to pick”; focus on representation and constraints, cite `ml-engineer` / decision guides.  
+- **`ml-engineer`**: Does not replace boundary analysis with leaderboard hype; always state baselines and **When NOT**.  
+- **`systems-engineer`**: Does not redefine scientific assumptions or feature semantics; cross-link `domain-scientist` / `researcher` docs.  
+- **`researcher`**: Avoid math-for-display detached from engineering context; tie claims to observable behavior or `failure-regions/` under each problem slug (global index: `failure-cases/index.md`).
+
+If work spans roles, still pick a **primary role** and use the `notes` field (or prose) to say what other roles must supply.
+
+---
+
+## 2. Required contribution metadata (YAML)
+
+Every contribution (top of the PR description **or** YAML front matter on changed docs) **must** include valid YAML like:
 
 ```yaml
-role: ml-engineer                    # 五选一，见上表
-domain: null                         # 可选；如 materials-science, drug-discovery
-problem_space: small-data-learning   # 与 docs/problem-space 或 ontology 对齐的 slug
-type: method-analysis                # 见下表「贡献类型」
+role: ml-engineer                    # one of five, see table above
+domain: null                         # optional, e.g. materials-science, drug-discovery
+problem_space: small-data-learning   # slug aligned with docs/problem-space or ontology
+type: method-analysis                # contribution type, see below
 summary: >-
-  一句话说明本贡献解决的知识缺口或验证目标（中文或英文均可，需可独立理解）
+  One sentence on the knowledge gap or validation goal (must stand alone)
 ```
 
-### 2.1 `type`（贡献类型，必选其一）
+### 2.1 `type` (pick exactly one)
 
-| `type` 取值 | 含义 |
-|-------------|------|
-| `method-analysis` | 方法族能力边界、归纳偏置、与替代方法比较 |
-| `data-definition` | 领域数据结构、特征语义、不变量（通常配合 `domain-scientist`） |
-| `failure-case` | 失败模式：成因、触发条件、检测、缓解、替代路径 |
-| `benchmark` | 可重复测量、成本/延迟/质量协议（常配合 `systems-engineer` 或 `data-scientist`） |
-| `system-design` | RAG/路由/部署/观测等系统层设计说明 |
+| `type` | Meaning |
+|--------|---------|
+| `method-analysis` | Method-family limits, inductive bias, comparison to alternatives |
+| `data-definition` | Domain data layout, feature semantics, invariants (often with `domain-scientist`) |
+| `failure-case` | Failure modes: cause, trigger, detection, mitigation, alternatives |
+| `benchmark` | Repeatable measurement, cost/latency/quality protocols (often `systems-engineer` or `data-scientist`) |
+| `system-design` | RAG, routing, deployment, observability, and related system design |
 
-可选扩展字段（推荐在 PR 描述或 front matter 中按需补充）：
+Optional fields (recommended in PR or front matter when relevant):
 
 ```yaml
-related_docs:                        # 可选：本贡献显式依赖或更新的 docs 路径
+related_docs:
   - docs/problem-space/small-data-learning/candidate-methods/svm.md
   - docs/problem-space/small-data-learning/failure-regions/small-scientific-overfitting.md
-related_examples:                    # 可选：仓库内 examples/ 或 benchmarks/ 路径
+related_examples:
   - examples/svm-small-scientific/
-notes: >-                           # 可选：跨角色协作说明、审阅假设、已知局限
-  主角色为 ml-engineer；领域特征表由 domain-scientist 在另一 PR 维护。
+notes: >-
+  Primary role ml-engineer; domain feature table maintained by domain-scientist in another PR.
 ```
 
-### 2.2 放在哪里
+### 2.2 Where metadata lives
 
-| 贡献形态 | 元数据位置 |
-|----------|------------|
-| 修改/新增 `docs/**/*.md` | 文件顶部 **YAML front matter** 中必须包含 `role`、`problem_space`、`type`；`domain`、`summary` 推荐与 PR 一致。 |
-| 仅代码/脚本/示例（`examples/`、`benchmarks/`、`src/`） | PR 描述顶部粘贴完整 YAML 块；并在对应 `README.md` 中复述 `role` / `problem_space` / `type`（可与文档 front matter 对齐）。 |
-| 二者兼有 | PR 与关键文档中的元数据应 **一致**，避免审阅歧义。 |
-
----
-
-## 3. 仓库与站点链接约定
-
-- MkDocs **只发布** `docs/` 下页面。指向 `examples/` 等仓库路径时，在 Markdown 中使用 **`repo_url` + `blob/main/...`** 的绝对链接（在 `mkdocs.yml` 中设置 `repo_url`，发布前将 `your-org/MethodSpace` 替换为真实仓库）。  
-- 每个 `examples/<name>/README.md` 顶部建议包含表格：**对应文档路径**、**问题空间标签**、**工程约束**、**失败模式自查**，并补充 **贡献角色 `role`** 与本示例对应的 `type`（如 `benchmark`）。
+| Contribution shape | Metadata location |
+|---------------------|-------------------|
+| Edits/additions under `docs/**/*.md` | YAML front matter at top of the file: required `role`, `problem_space`, `type`; `domain` and `summary` should match the PR. |
+| Code/scripts/examples only (`examples/`, `benchmarks/`, `src/`) | Full YAML block at top of PR; repeat `role` / `problem_space` / `type` in the relevant `README.md`. |
+| Both | Keep PR and key docs **consistent** to avoid review ambiguity. |
 
 ---
 
-## 4. 文档页面模板（在角色边界内写作）
+## 3. Repository and site linking
 
-### 问题空间（`docs/problem-space/<slug>/index.md` 及同目录切片页）
-
-通常以 **`domain-scientist`**（数据与约束定义）或 **`ml-engineer`**（方法映射综述）为主；勿混写未声明的业务逻辑。
-
-1. 数据结构特征  
-2. 工程约束  
-3. 适合的方法族  
-4. 不适合的方法族  
-5. 常见失败案例（链接同 slug 下 `failure-regions/`，必要时链到全局 `failure-cases/index.md`）  
-6. 工程直觉（链接 `engineering-constraints/` 与相关 `examples/`）
-
-### 条件候选方法页（`docs/problem-space/<slug>/candidate-methods/*.md`）
-
-通常 **`ml-engineer`** 或 **`researcher`** 为主；含实验曲线时可有 **`data-scientist`** 补充段落并声明。
-
-1. 核心思想  
-2. 归纳偏置  
-3. 适合的问题  
-4. 不适合的问题  
-5. 计算成本  
-6. 可扩展性  
-7. 可解释性  
-8. 部署约束  
-9. 失败模式（链接失败案例）  
-10. 与替代方法对比  
-11. **When NOT**（使用 `!!! warning` admonition）
-
-### 页尾「另见」
-
-链到至少：同问题或相邻问题的 `problem-space`、一个 `decision-guides` 或 `failure-regions`、一个相关工程约束或证据页。全库须满足 `docs/ontology/metadata-schema.md` 中的机器可读字段（见 `scripts/validate_doc_metadata.py`）。
+- MkDocs **publishes only** pages under `docs/`. For paths like `examples/`, use absolute Markdown links built from **`repo_url` + `blob/main/...`** (set `repo_url` in `mkdocs.yml`; replace `your-org/MethodSpace` with the real repo).  
+- Each `examples/<name>/README.md` should open with a short table: **linked doc paths**, **problem-space tags**, **engineering constraints**, **failure-mode checklist**, plus contributor **`role`** and example **`type`** (e.g. `benchmark`).
 
 ---
 
-## 5. 命名与标签
+## 4. Page templates (stay inside role boundaries)
 
-- 文档路径：`kebab-case` 英文文件名。  
-- Python：`snake_case`；可安装包位于 `src/methodspace/`。  
-- `tags` 与 `ontology/`、`problem_space` 切片保持一致（建议 `kebab-case`）。
+### Problem space (`docs/problem-space/<slug>/index.md` and sibling slices)
+
+Usually led by **`domain-scientist`** (data and constraints) or **`ml-engineer`** (method mapping overview); do not mix undeclared business logic.
+
+1. Data-structure characteristics  
+2. Engineering constraints  
+3. Suitable method families  
+4. Unsuitable method families  
+5. Common failure cases (link `failure-regions/` under the same slug; link global `failure-cases/index.md` when needed)  
+6. Engineering intuition (link `engineering-constraints/` and relevant `examples/`)
+
+### Conditional candidate method pages (`docs/problem-space/<slug>/candidate-methods/*.md`)
+
+Usually **`ml-engineer`** or **`researcher`**; add **`data-scientist`** paragraphs when showing curves, and declare it.
+
+1. Core idea  
+2. Inductive bias  
+3. Suitable problems  
+4. Unsuitable problems  
+5. Compute cost  
+6. Scalability  
+7. Interpretability  
+8. Deployment constraints  
+9. Failure modes (link failure cases)  
+10. Comparison to alternatives  
+11. **When NOT** (use `!!! warning`)
+
+### Footer “See also”
+
+Link to at least: another `problem-space` page (same or adjacent problem), one `decision-guides` or `failure-regions` page, and one engineering-constraint or evidence page. Machine-readable fields must satisfy `docs/ontology/metadata-schema.md` (see `scripts/validate_doc_metadata.py`).
 
 ---
 
-## 6. 读者向说明
+## 5. Naming and tags
 
-贡献者角色与写作边界的**可读版**见站内文档 [`docs/philosophy/contributor-roles.md`](docs/philosophy/contributor-roles.md)（MkDocs 构建后位于「理念」导航下）。
+- Docs: `kebab-case` English filenames.  
+- Python: `snake_case`; installable package under `src/methodspace/`.  
+- `tags` should align with `ontology/` and `problem_space` slices (prefer `kebab-case`).
+
+---
+
+## 6. Reader-facing overview
+
+Contributor roles and writing boundaries are summarized for readers in [`docs/philosophy/contributor-roles.md`](docs/philosophy/contributor-roles.md) (under “Philosophy” in the MkDocs nav).

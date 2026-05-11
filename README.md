@@ -1,66 +1,66 @@
 # MethodSpace
 
-MethodSpace 是一个**混合知识库 + 可执行工程实验室**：用 MkDocs 组织「问题 → 方法 → 约束 → 失败模式」的决策知识，并用 Python 示例提供**可复现的验证骨架**。
+MethodSpace is a **hybrid methodology atlas and executable engineering lab**: MkDocs organizes decision knowledge as **problem → method → constraints → failure modes**, and Python examples provide **minimal reproducible validation scaffolds**.
 
-## 不是什么
+## What it is not
 
-- 教程网站、模型动物园、排行榜、论文摘要合集或「最强模型清单」。
+- A tutorial site, model zoo, leaderboard, paper digest, or “strongest model” checklist.
 
-## 是什么
+## What it is
 
-- AI 方法论图谱（问题结构优先）
-- 面向工程约束的方法选型与排除规则
-- 可运行的最小实验与基准脚本（强调 **WHY**，而非仅 HOW）
+- A problem-first AI methodology map  
+- Method selection and exclusion rules under engineering constraints  
+- Small runnable experiments and benchmark scripts focused on **why**, not only **how**
 
-## 快速开始
+## Quick start
 
-### 文档站（MkDocs + Material）
+### Documentation site (MkDocs + Material)
 
 ```bash
 python -m pip install -r requirements-docs.txt
 mkdocs serve
 ```
 
-若默认 PyPI 镜像返回 **403**，可临时指定官方索引，例如：
+If your default PyPI mirror returns **403**, point pip at the official index, for example:
 
 ```bash
 python -m pip install -r requirements-docs.txt -i https://pypi.org/simple
 python -m pip install -e . -i https://pypi.org/simple
 ```
 
-浏览器打开 `http://127.0.0.1:8000` 查看站点。生产构建：
+Open `http://127.0.0.1:8000` in a browser. Production build:
 
 ```bash
 mkdocs build --strict
 ```
 
-### Python 示例（可选依赖分组）
+### Python examples (optional dependency groups)
 
 ```bash
 python -m pip install -e ".[xgboost,torch]"
 ```
 
-各示例目录见 [`examples/`](examples/)，每个 `README.md` 说明**适用问题、数据结构与何时不应外推**。
+See [`examples/`](examples/); each `README.md` states **problem fit, data assumptions, and when not to extrapolate**.
 
-### 仓库与文档互链
+### Links between docs and the repo
 
-- 文档内指向源码的链接使用 `mkdocs.yml` 中的 `repo_url`（默认占位：`your-org/MethodSpace`），发布前请替换为你的组织与仓库名。
+- Links from docs into source use `repo_url` in `mkdocs.yml` (placeholder `your-org/MethodSpace`—replace with your org and repo before publishing).
 
-## 目录一览
+## Repository layout
 
-| 路径 | 说明 |
-|------|------|
-| `docs/` | 方法论主站（**问题空间为根**：`problem-space/<slug>/` 含 `data-geometry`、`constraints`、`evidence`、`failure-regions`、`candidate-methods`） |
-| `examples/` | 端到端可运行示例 |
-| `experiments/` | 扩展消融与多配置复现 |
-| `benchmarks/` | 延迟/吞吐等可重复测量 |
-| `notebooks/` | 横切分析 |
-| `src/methodspace/` | 共享轻量库（指标、路由模拟、计时） |
-| `ontology/` | `export_knowledge_graph.py` 生成的 `ontology.json` / `edges.json`（CI 每次构建刷新） |
-| `datasets/` | 数据清单与下载说明（不放侵权大文件） |
+| Path | Purpose |
+|------|---------|
+| `docs/` | Main methodology site (**problem-space root**: `problem-space/<slug>/` with `data-geometry`, `constraints`, `evidence`, `failure-regions`, `candidate-methods`) |
+| `examples/` | End-to-end runnable examples |
+| `experiments/` | Ablations and multi-config reproductions |
+| `benchmarks/` | Repeatable latency/throughput measurements |
+| `notebooks/` | Cross-cutting analyses |
+| `src/methodspace/` | Shared lightweight library (metrics, routing toy, timing) |
+| `ontology/` | `ontology.json` / `edges.json` produced by `export_knowledge_graph.py` (refreshed on CI builds) |
+| `datasets/` | Manifests and download notes (no large copyrighted blobs in git) |
 
-详见 [`CONTRIBUTING.md`](CONTRIBUTING.md)。
+See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
-## 许可证
+## License
 
-MIT，见 [`LICENSE`](LICENSE)。
+GNU General Public License v3.0 only (**GPL-3.0-only**). See [`LICENSE`](LICENSE).
