@@ -1,0 +1,18 @@
+{
+  "sklearn_gbrt": {
+    "train_acc": 0.98,
+    "val_acc": 0.8875
+  },
+  "random_forest": {
+    "train_acc": 1.0,
+    "val_acc": 0.9025
+  },
+  "sklearn_mlp": {
+    "train_acc": 1.0,
+    "val_acc": 0.9425
+  },
+  "xgboost": {
+    "train_acc": 0.995625,
+    "val_acc": 0.9075
+  }
+}

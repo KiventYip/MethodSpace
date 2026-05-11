@@ -1,0 +1,1380 @@
+{
+  "nodes": [
+    {
+      "id": "contribute/contributor-roles",
+      "path": "docs/contribute/contributor-roles.md",
+      "title": "Contributor roles & responsibilities",
+      "roles": "",
+      "domain": "null",
+      "problem_space": "ontology",
+      "type": "system-design",
+      "summary": "Five contributor roles and their boundaries so problem, method, and engineering narratives stay distinct."
+    },
+    {
+      "id": "contribute/domain-scientist-guide",
+      "path": "docs/contribute/domain-scientist-guide.md",
+      "title": "Domain scientist guide",
+      "roles": "",
+      "problem_space": "problem-space-index",
+      "type": "data-definition",
+      "summary": "How to document invariants, measurement artefacts, and schema assumptions without drifting into model marketing.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "contribute/evidence-standards",
+      "path": "docs/contribute/evidence-standards.md",
+      "title": "Evidence standards",
+      "roles": "",
+      "problem_space": "problem-space-index",
+      "type": "benchmark",
+      "summary": "Minimum bar for linking examples, benchmarks, or notebooks from documentation pages.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "contribute/index",
+      "path": "docs/contribute/index.md",
+      "title": "Contribute to MethodSpace"
+    },
+    {
+      "id": "contribute/metadata-schema",
+      "path": "docs/contribute/metadata-schema.md",
+      "title": "Page metadata schema (machine-readable)",
+      "problem_space": "problem-space-index",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Front-matter fields under docs/ used by validation scripts and the knowledge-graph exporter.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "contribute/ml-engineer-guide",
+      "path": "docs/contribute/ml-engineer-guide.md",
+      "title": "ML engineer guide",
+      "roles": "",
+      "problem_space": "problem-space-index",
+      "type": "method-analysis",
+      "summary": "How to document method families with baselines, failure regions, and explicit When NOT guidance.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "contribute/systems-engineer-guide",
+      "path": "docs/contribute/systems-engineer-guide.md",
+      "title": "Systems engineer guide",
+      "roles": "",
+      "problem_space": "problem-space-index",
+      "type": "system-design",
+      "summary": "How to document routing, observability, and cost without rewriting scientific assumptions.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "decision-protocols/baseline-first-principle",
+      "path": "docs/decision-protocols/baseline-first-principle.md",
+      "title": "Baseline-first principle",
+      "tags": "[decision, classical-ml, deep-learning]"
+    },
+    {
+      "id": "decision-protocols/constraint-tradeoffs",
+      "path": "docs/decision-protocols/constraint-tradeoffs.md",
+      "title": "Constraint trade-offs",
+      "tags": "[decision, engineering]"
+    },
+    {
+      "id": "decision-protocols/failure-analysis",
+      "path": "docs/decision-protocols/failure-analysis.md",
+      "title": "Failure analysis catalogue",
+      "tags": "[decision, failure]"
+    },
+    {
+      "id": "decision-protocols/index",
+      "path": "docs/decision-protocols/index.md",
+      "title": "Decision protocols"
+    },
+    {
+      "id": "decision-protocols/method-selection",
+      "path": "docs/decision-protocols/method-selection.md",
+      "title": "Method selection & LLM triage",
+      "tags": "[decision, llm, baselines]"
+    },
+    {
+      "id": "decision-protocols/model-routing",
+      "path": "docs/decision-protocols/model-routing.md",
+      "title": "Model routing (latency & cost)",
+      "tags": "[decision, latency, cost]"
+    },
+    {
+      "id": "decision-protocols/scientific-ml-selection",
+      "path": "docs/decision-protocols/scientific-ml-selection.md",
+      "title": "Scientific ML selection",
+      "tags": "[decision, scientific-ml]"
+    },
+    {
+      "id": "decision-protocols/small-data-regime",
+      "path": "docs/decision-protocols/small-data-regime.md",
+      "title": "Model selection under small-data regimes",
+      "tags": "[decision, small-data]"
+    },
+    {
+      "id": "domain-applications/climate-and-weather",
+      "path": "docs/domain-applications/climate-and-weather.md",
+      "title": "Climate & weather",
+      "tags": "[domain, climate]"
+    },
+    {
+      "id": "domain-applications/drug-discovery",
+      "path": "docs/domain-applications/drug-discovery.md",
+      "title": "Drug discovery",
+      "tags": "[domain, drug]"
+    },
+    {
+      "id": "domain-applications/index",
+      "path": "docs/domain-applications/index.md",
+      "title": "Domain applications index"
+    },
+    {
+      "id": "domain-applications/materials-science",
+      "path": "docs/domain-applications/materials-science.md",
+      "title": "Materials science",
+      "tags": "[domain, materials]"
+    },
+    {
+      "id": "engineering-constraints/accuracy-and-quality-targets",
+      "path": "docs/engineering-constraints/accuracy-and-quality-targets.md",
+      "title": "Accuracy & quality targets",
+      "tags": "[constraints, accuracy, quality]"
+    },
+    {
+      "id": "engineering-constraints/data-scale-and-labeling",
+      "path": "docs/engineering-constraints/data-scale-and-labeling.md",
+      "title": "Data scale & labelling",
+      "tags": "[engineering, data]"
+    },
+    {
+      "id": "engineering-constraints/gpu-memory-and-throughput",
+      "path": "docs/engineering-constraints/gpu-memory-and-throughput.md",
+      "title": "GPU memory & throughput",
+      "tags": "[engineering, gpu]"
+    },
+    {
+      "id": "engineering-constraints/index",
+      "path": "docs/engineering-constraints/index.md",
+      "title": "Engineering constraints index"
+    },
+    {
+      "id": "engineering-constraints/interpretability-requirements",
+      "path": "docs/engineering-constraints/interpretability-requirements.md",
+      "title": "Interpretability requirements",
+      "tags": "[constraints, interpretability, compliance]"
+    },
+    {
+      "id": "engineering-constraints/large-scale-training",
+      "path": "docs/engineering-constraints/large-scale-training.md",
+      "title": "Large-scale training constraints",
+      "tags": "[constraints, scale, distributed]"
+    },
+    {
+      "id": "engineering-constraints/latency-slo-and-batching",
+      "path": "docs/engineering-constraints/latency-slo-and-batching.md",
+      "title": "Latency SLOs & batching",
+      "tags": "[engineering, latency]"
+    },
+    {
+      "id": "engineering-constraints/low-compute",
+      "path": "docs/engineering-constraints/low-compute.md",
+      "title": "Low-compute constraints",
+      "tags": "[constraints, compute, edge]"
+    },
+    {
+      "id": "engineering-constraints/observability-and-evaluation",
+      "path": "docs/engineering-constraints/observability-and-evaluation.md",
+      "title": "Observability & evaluation",
+      "tags": "[engineering, eval]"
+    },
+    {
+      "id": "engineering-constraints/safety-and-compliance",
+      "path": "docs/engineering-constraints/safety-and-compliance.md",
+      "title": "Safety & compliance",
+      "tags": "[engineering, compliance]"
+    },
+    {
+      "id": "evidence/benchmarks",
+      "path": "docs/evidence/benchmarks.md",
+      "title": "Benchmarks"
+    },
+    {
+      "id": "evidence/case-studies",
+      "path": "docs/evidence/case-studies.md",
+      "title": "Case studies"
+    },
+    {
+      "id": "evidence/experiments",
+      "path": "docs/evidence/experiments.md",
+      "title": "Experiments"
+    },
+    {
+      "id": "evidence/index",
+      "path": "docs/evidence/index.md",
+      "title": "Evidence & reproducibility",
+      "description": "How claims stay tethered to protocols, artefacts, and counterexamples after a method is chosen."
+    },
+    {
+      "id": "evidence/reproducibility",
+      "path": "docs/evidence/reproducibility.md",
+      "title": "Reproducibility"
+    },
+    {
+      "id": "failure-cases/clustering-instability",
+      "path": "docs/failure-cases/clustering-instability.md",
+      "title": "Clustering instability (permalink stub)",
+      "problem_space": "small-data-learning",
+      "roles": "",
+      "type": "failure-case",
+      "summary": "Stable permalink; canonical narrative lives under small-data learning failure regions.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "failure-cases/gnn-over-smoothing",
+      "path": "docs/failure-cases/gnn-over-smoothing.md",
+      "title": "GNN over-smoothing (permalink stub)",
+      "problem_space": "graph-structured-data",
+      "roles": "",
+      "type": "failure-case",
+      "summary": "Stable permalink; canonical narrative lives under graph-structured data failure regions.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "failure-cases/index",
+      "path": "docs/failure-cases/index.md",
+      "title": "Failure-case index"
+    },
+    {
+      "id": "failure-cases/llm-hallucination-workflows",
+      "path": "docs/failure-cases/llm-hallucination-workflows.md",
+      "title": "LLM hallucination & audit (permalink stub)",
+      "problem_space": "long-context-reasoning",
+      "roles": "",
+      "type": "failure-case",
+      "summary": "Stable permalink; canonical narrative lives under long-context reasoning failure regions.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "failure-cases/overfitting-small-data",
+      "path": "docs/failure-cases/overfitting-small-data.md",
+      "title": "Small-data overfitting (permalink stub)",
+      "problem_space": "small-data-learning",
+      "roles": "",
+      "type": "failure-case",
+      "summary": "Stable permalink; long-form content now lives in the small-data failure region.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "failure-cases/rag-enterprise-failures",
+      "path": "docs/failure-cases/rag-enterprise-failures.md",
+      "title": "Enterprise RAG failures (permalink stub)",
+      "problem_space": "retrieval-intensive-systems",
+      "roles": "",
+      "type": "failure-case",
+      "summary": "Stable permalink; canonical narrative lives under retrieval-intensive failure regions.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "failure-cases/rnn-gradient-collapse",
+      "path": "docs/failure-cases/rnn-gradient-collapse.md",
+      "title": "RNN gradient collapse (permalink stub)",
+      "problem_space": "sequential-modeling",
+      "roles": "",
+      "type": "failure-case",
+      "summary": "Stable permalink; canonical narrative lives under sequential modelling failure regions.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "failure-cases/small-scientific-overfitting",
+      "path": "docs/failure-cases/small-scientific-overfitting.md",
+      "title": "Overfitting on small scientific datasets (permalink stub)",
+      "problem_space": "small-data-learning",
+      "roles": "",
+      "type": "failure-case",
+      "summary": "Stable permalink; long-form content now lives in the small-data failure region.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "failure-cases/transformer-hallucination",
+      "path": "docs/failure-cases/transformer-hallucination.md",
+      "title": "Transformer hallucination (permalink stub)",
+      "problem_space": "long-context-reasoning",
+      "roles": "",
+      "type": "failure-case",
+      "summary": "Stable permalink; canonical narrative lives under long-context reasoning failure regions.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "failure-cases/unstable-rl",
+      "path": "docs/failure-cases/unstable-rl.md",
+      "title": "Unstable RL (permalink stub)",
+      "problem_space": "sequential-modeling",
+      "roles": "",
+      "type": "failure-case",
+      "summary": "Stable permalink; canonical narrative lives under sequential modelling failure regions.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "glossary/index",
+      "path": "docs/glossary/index.md",
+      "title": "Glossary index"
+    },
+    {
+      "id": "glossary/terms",
+      "path": "docs/glossary/terms.md",
+      "title": "Glossary"
+    },
+    {
+      "id": "index",
+      "path": "docs/index.md",
+      "title": "MethodSpace home",
+      "description": "A problem-first atlas of ML methods with executable validation hooks"
+    },
+    {
+      "id": "llm-systems/cost-routing",
+      "path": "docs/llm-systems/cost-routing.md",
+      "title": "Cost-aware routing",
+      "tags": "[llm, cost]"
+    },
+    {
+      "id": "llm-systems/index",
+      "path": "docs/llm-systems/index.md",
+      "title": "LLM systems"
+    },
+    {
+      "id": "llm-systems/rag-architecture",
+      "path": "docs/llm-systems/rag-architecture.md",
+      "title": "RAG architecture",
+      "tags": "[llm, rag]"
+    },
+    {
+      "id": "llm-systems/tool-use-and-agents",
+      "path": "docs/llm-systems/tool-use-and-agents.md",
+      "title": "Tool use & agents",
+      "tags": "[llm, agents]"
+    },
+    {
+      "id": "llm-systems/when-not-to-use-llms",
+      "path": "docs/llm-systems/when-not-to-use-llms.md",
+      "title": "When large models should not be the default",
+      "tags": "[llm, decision]"
+    },
+    {
+      "id": "methods/index",
+      "path": "docs/methods/index.md",
+      "title": "Method-family index"
+    },
+    {
+      "id": "methods/llm-systems/claude-opus",
+      "path": "docs/methods/llm-systems/claude-opus.md",
+      "title": "Claude Opus (legacy stub)",
+      "problem_space": "long-context-reasoning",
+      "type": "system-design",
+      "roles": "",
+      "summary": "Product-style pages are deprecated; use problem-scoped conditional LLM family notes instead."
+    },
+    {
+      "id": "methods/llm-systems/deepseek",
+      "path": "docs/methods/llm-systems/deepseek.md",
+      "title": "DeepSeek (legacy stub)",
+      "problem_space": "long-context-reasoning",
+      "type": "system-design",
+      "roles": "",
+      "summary": "Product-style pages are deprecated; use problem-scoped conditional LLM family notes instead."
+    },
+    {
+      "id": "methods/llm-systems/gpt-4-1",
+      "path": "docs/methods/llm-systems/gpt-4-1.md",
+      "title": "GPT-4.1 (legacy stub)",
+      "problem_space": "long-context-reasoning",
+      "type": "system-design",
+      "roles": "",
+      "summary": "Product-style pages are deprecated; use problem-scoped conditional LLM family notes instead."
+    },
+    {
+      "id": "methods/llm-systems/qwen",
+      "path": "docs/methods/llm-systems/qwen.md",
+      "title": "Qwen (legacy stub)",
+      "problem_space": "long-context-reasoning",
+      "type": "system-design",
+      "roles": "",
+      "summary": "Product-style pages are deprecated; use problem-scoped conditional LLM family notes instead."
+    },
+    {
+      "id": "ontology/conceptual-map",
+      "path": "docs/ontology/conceptual-map.md",
+      "title": "Conceptual map",
+      "tags": "[ontology]"
+    },
+    {
+      "id": "ontology/index",
+      "path": "docs/ontology/index.md",
+      "title": "Ontology and machine-readable hooks"
+    },
+    {
+      "id": "ontology/metadata-schema",
+      "path": "docs/ontology/metadata-schema.md",
+      "title": "Page metadata schema (machine-readable)",
+      "problem_space": "problem-space-index",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Front-matter fields under docs/ used by validation scripts and the knowledge-graph exporter; clarifies preferred singular role vs legacy roles list and method-analysis on candidate-method pages.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "ontology/tags-and-facets",
+      "path": "docs/ontology/tags-and-facets.md",
+      "title": "Tags and facets",
+      "tags": "[ontology, tags]"
+    },
+    {
+      "id": "philosophy/anti-patterns",
+      "path": "docs/philosophy/anti-patterns.md",
+      "title": "Anti-patterns",
+      "tags": "[philosophy]"
+    },
+    {
+      "id": "philosophy/atlas-principles",
+      "path": "docs/philosophy/atlas-principles.md",
+      "title": "Atlas principles",
+      "tags": "[philosophy, atlas]"
+    },
+    {
+      "id": "philosophy/contributor-roles",
+      "path": "docs/philosophy/contributor-roles.md",
+      "title": "Contributor roles (moved)"
+    },
+    {
+      "id": "philosophy/core-principles",
+      "path": "docs/philosophy/core-principles.md",
+      "title": "Core principles",
+      "tags": "[philosophy, atlas]"
+    },
+    {
+      "id": "philosophy/failure-first-thinking",
+      "path": "docs/philosophy/failure-first-thinking.md",
+      "title": "Failure-first thinking",
+      "tags": "[philosophy, failure]"
+    },
+    {
+      "id": "philosophy/index",
+      "path": "docs/philosophy/index.md",
+      "title": "Philosophy"
+    },
+    {
+      "id": "philosophy/methodspace-v01-design",
+      "path": "docs/philosophy/methodspace-v01-design.md",
+      "title": "MethodSpace v0.1 design note"
+    },
+    {
+      "id": "philosophy/non-goals",
+      "path": "docs/philosophy/non-goals.md",
+      "title": "Non-goals",
+      "tags": "[philosophy]"
+    },
+    {
+      "id": "philosophy/ontology",
+      "path": "docs/philosophy/ontology.md",
+      "title": "Ontology (reader view)",
+      "tags": "[philosophy, ontology]"
+    },
+    {
+      "id": "philosophy/why-methodspace",
+      "path": "docs/philosophy/why-methodspace.md",
+      "title": "Why MethodSpace exists",
+      "tags": "[philosophy]"
+    },
+    {
+      "id": "problem-space/graph-structured-data/candidate-methods",
+      "path": "docs/problem-space/graph-structured-data/candidate-methods.md",
+      "title": "Candidate methods",
+      "problem_space": "graph-structured-data",
+      "roles": "",
+      "type": "method-analysis",
+      "summary": "Consolidated candidate methods for the graph-structured-data problem family.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/graph-structured-data/constraints",
+      "path": "docs/problem-space/graph-structured-data/constraints.md",
+      "title": "Engineering constraints (graph-structured-data)",
+      "problem_space": "graph-structured-data",
+      "data_geometry": "[]",
+      "constraints": "",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "system-design",
+      "summary": "Operational constraints for graph workloads (construction stability, serving cost, auditability).",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/graph-structured-data/evidence",
+      "path": "docs/problem-space/graph-structured-data/evidence.md",
+      "title": "Executable evidence (graph-structured-data)",
+      "problem_space": "graph-structured-data",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "benchmark",
+      "summary": "Minimal in-repo pointers to examples, benchmarks, experiments, and notebooks.",
+      "evidence_links": ""
+    },
+    {
+      "id": "problem-space/graph-structured-data/failure-regions",
+      "path": "docs/problem-space/graph-structured-data/failure-regions.md",
+      "title": "Failure regions",
+      "problem_space": "graph-structured-data",
+      "roles": "",
+      "type": "method-analysis",
+      "summary": "Consolidated failure regions for the graph-structured-data problem family.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/graph-structured-data/index",
+      "path": "docs/problem-space/graph-structured-data/index.md",
+      "title": "Graph-structured data (problem space)",
+      "tags": "[problem-space, graphs]",
+      "problem_space": "graph-structured-data",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Relational predictions on molecular graphs, knowledge-graph neighbourhoods, and social networks.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/graph-structured-data/invariances",
+      "path": "docs/problem-space/graph-structured-data/invariances.md",
+      "title": "Invariances & representation (graph-structured-data)",
+      "problem_space": "graph-structured-data",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Permutation equivariance, locality, and other structural priors that govern graph learning.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/index",
+      "path": "docs/problem-space/index.md",
+      "title": "Problem space index",
+      "problem_space": "problem-space-index",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Entry hub organised by problem structure rather than model brand.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/long-context-reasoning/candidate-methods",
+      "path": "docs/problem-space/long-context-reasoning/candidate-methods.md",
+      "title": "Candidate methods (long-context & LLM APIs)",
+      "problem_space": "long-context-reasoning",
+      "data_geometry": "",
+      "constraints": "",
+      "failure_modes": "",
+      "candidate_methods": "",
+      "roles": "",
+      "type": "system-design",
+      "summary": "Organises closed-source LLM options around engineering constraints and failure domains instead of a product SKU ontology.",
+      "evidence_links": ""
+    },
+    {
+      "id": "problem-space/long-context-reasoning/constraints",
+      "path": "docs/problem-space/long-context-reasoning/constraints.md",
+      "title": "Engineering constraints (long-context-reasoning)",
+      "problem_space": "long-context-reasoning",
+      "data_geometry": "[]",
+      "constraints": "",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "system-design",
+      "summary": "Operational constraints for long-context stacks (context limits, dollar cost, tool latency).",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/long-context-reasoning/data-geometry",
+      "path": "docs/problem-space/long-context-reasoning/data-geometry.md",
+      "title": "Data geometry (long-context-reasoning)",
+      "problem_space": "long-context-reasoning",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Machine-readable slice of data regimes and representational assumptions, cross-linked with the overview.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/long-context-reasoning/evidence",
+      "path": "docs/problem-space/long-context-reasoning/evidence.md",
+      "title": "Executable evidence (long-context-reasoning)",
+      "problem_space": "long-context-reasoning",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "benchmark",
+      "summary": "Minimal in-repo pointers to examples, benchmarks, experiments, and notebooks.",
+      "evidence_links": ""
+    },
+    {
+      "id": "problem-space/long-context-reasoning/failure-regions",
+      "path": "docs/problem-space/long-context-reasoning/failure-regions.md",
+      "title": "Failure regions",
+      "problem_space": "long-context-reasoning",
+      "roles": "",
+      "type": "method-analysis",
+      "summary": "Consolidated failure regions for the long-context-reasoning problem family.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/long-context-reasoning/index",
+      "path": "docs/problem-space/long-context-reasoning/index.md",
+      "title": "Long-context reasoning (problem space)",
+      "tags": "[problem-space, llm, reasoning]",
+      "problem_space": "long-context-reasoning",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Evidence scattered across long documents, attachments, or transcripts that must be aggregated and cited reliably.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/low-latency-inference/candidate-methods",
+      "path": "docs/problem-space/low-latency-inference/candidate-methods.md",
+      "title": "Candidate methods",
+      "problem_space": "low-latency-inference",
+      "roles": "",
+      "type": "method-analysis",
+      "summary": "Consolidated candidate methods for the low-latency-inference problem family.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/low-latency-inference/constraints",
+      "path": "docs/problem-space/low-latency-inference/constraints.md",
+      "title": "Engineering constraints (low-latency-inference)",
+      "problem_space": "low-latency-inference",
+      "data_geometry": "[]",
+      "constraints": "",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "system-design",
+      "summary": "Operational constraints for low-latency paths (batching, tail latency, hardware ceilings).",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/low-latency-inference/data-geometry",
+      "path": "docs/problem-space/low-latency-inference/data-geometry.md",
+      "title": "Data geometry (low-latency-inference)",
+      "problem_space": "low-latency-inference",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Machine-readable slice of data regimes and representational assumptions, cross-linked with the overview.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/low-latency-inference/evidence",
+      "path": "docs/problem-space/low-latency-inference/evidence.md",
+      "title": "Executable evidence (low-latency-inference)",
+      "problem_space": "low-latency-inference",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "benchmark",
+      "summary": "Minimal in-repo pointers to examples, benchmarks, experiments, and notebooks.",
+      "evidence_links": ""
+    },
+    {
+      "id": "problem-space/low-latency-inference/failure-regions",
+      "path": "docs/problem-space/low-latency-inference/failure-regions.md",
+      "title": "Failure regions (low-latency-inference)",
+      "problem_space": "low-latency-inference",
+      "roles": "",
+      "type": "method-analysis",
+      "summary": "Tail-latency spikes from dynamic batching, cold starts, and cache misses.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/low-latency-inference/index",
+      "path": "docs/problem-space/low-latency-inference/index.md",
+      "title": "Low-latency inference (problem space)",
+      "tags": "[problem-space, latency]",
+      "problem_space": "low-latency-inference",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Online serving where p95/p99 latency dominates average throughput metrics.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/multimodal-learning/candidate-methods",
+      "path": "docs/problem-space/multimodal-learning/candidate-methods.md",
+      "title": "Candidate methods (multimodal-learning)",
+      "problem_space": "multimodal-learning",
+      "roles": "",
+      "type": "method-analysis",
+      "summary": "Summarises multimodal routing patterns; pair alignment pre-training with structured branches for tabular or graph modali...",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/multimodal-learning/constraints",
+      "path": "docs/problem-space/multimodal-learning/constraints.md",
+      "title": "Engineering constraints (multimodal-learning)",
+      "problem_space": "multimodal-learning",
+      "data_geometry": "[]",
+      "constraints": "",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "system-design",
+      "summary": "Operational constraints for multimodal systems (alignment coverage, modality dropout, latency).",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/multimodal-learning/data-geometry",
+      "path": "docs/problem-space/multimodal-learning/data-geometry.md",
+      "title": "Data geometry (multimodal-learning)",
+      "problem_space": "multimodal-learning",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Machine-readable slice of data regimes and representational assumptions, cross-linked with the overview.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/multimodal-learning/evidence",
+      "path": "docs/problem-space/multimodal-learning/evidence.md",
+      "title": "Executable evidence (multimodal-learning)",
+      "problem_space": "multimodal-learning",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "benchmark",
+      "summary": "Minimal in-repo pointers to examples, benchmarks, experiments, and notebooks.",
+      "evidence_links": ""
+    },
+    {
+      "id": "problem-space/multimodal-learning/failure-regions",
+      "path": "docs/problem-space/multimodal-learning/failure-regions.md",
+      "title": "Failure regions (multimodal-learning)",
+      "problem_space": "multimodal-learning",
+      "roles": "",
+      "type": "method-analysis",
+      "summary": "No dedicated failure monographs yet; cross-link to long-context and retrieval stacks when alignment noise dominates.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/multimodal-learning/index",
+      "path": "docs/problem-space/multimodal-learning/index.md",
+      "title": "Multimodal learning (problem space)",
+      "tags": "[problem-space, multimodal]",
+      "problem_space": "multimodal-learning",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Joint representations across vision, language, audio, and sensors with pervasive misalignment noise.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/retrieval-intensive-systems/candidate-methods",
+      "path": "docs/problem-space/retrieval-intensive-systems/candidate-methods.md",
+      "title": "Candidate methods (retrieval-intensive-systems)",
+      "problem_space": "retrieval-intensive-systems",
+      "roles": "",
+      "type": "method-analysis",
+      "summary": "Hybrid lexical + dense retrieval, rerankers, tool-backed fact lookup, and constrained generation.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/retrieval-intensive-systems/constraints",
+      "path": "docs/problem-space/retrieval-intensive-systems/constraints.md",
+      "title": "Engineering constraints (retrieval-intensive-systems)",
+      "problem_space": "retrieval-intensive-systems",
+      "data_geometry": "[]",
+      "constraints": "",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "system-design",
+      "summary": "Operational constraints for retrieval stacks (index freshness, reranker cost, compliance logging).",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/retrieval-intensive-systems/data-geometry",
+      "path": "docs/problem-space/retrieval-intensive-systems/data-geometry.md",
+      "title": "Data geometry (retrieval-intensive-systems)",
+      "problem_space": "retrieval-intensive-systems",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Machine-readable slice of data regimes and representational assumptions, cross-linked with the overview.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/retrieval-intensive-systems/evidence",
+      "path": "docs/problem-space/retrieval-intensive-systems/evidence.md",
+      "title": "Executable evidence (retrieval-intensive-systems)",
+      "problem_space": "retrieval-intensive-systems",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "benchmark",
+      "summary": "Minimal in-repo pointers to examples, benchmarks, experiments, and notebooks.",
+      "evidence_links": ""
+    },
+    {
+      "id": "problem-space/retrieval-intensive-systems/failure-regions",
+      "path": "docs/problem-space/retrieval-intensive-systems/failure-regions.md",
+      "title": "Failure regions",
+      "problem_space": "retrieval-intensive-systems",
+      "roles": "",
+      "type": "method-analysis",
+      "summary": "Consolidated failure regions for the retrieval-intensive-systems problem family.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/retrieval-intensive-systems/index",
+      "path": "docs/problem-space/retrieval-intensive-systems/index.md",
+      "title": "Retrieval-intensive systems (problem space)",
+      "tags": "[problem-space, rag, retrieval]",
+      "problem_space": "retrieval-intensive-systems",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Hybrid corpora, multi-hop evidence, and RAG-style stacks where data engineering dominates model size.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/scientific-machine-learning/candidate-methods",
+      "path": "docs/problem-space/scientific-machine-learning/candidate-methods.md",
+      "title": "Candidate methods",
+      "problem_space": "scientific-machine-learning",
+      "roles": "",
+      "type": "method-analysis",
+      "summary": "Consolidated candidate methods for the scientific-machine-learning problem family.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/scientific-machine-learning/constraints",
+      "path": "docs/problem-space/scientific-machine-learning/constraints.md",
+      "title": "Engineering constraints (scientific-machine-learning)",
+      "problem_space": "scientific-machine-learning",
+      "data_geometry": "[]",
+      "constraints": "",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "system-design",
+      "summary": "Operational constraint hub for this problem family; authoritative vocabulary under engineering-constraints/.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/scientific-machine-learning/data-geometry",
+      "path": "docs/problem-space/scientific-machine-learning/data-geometry.md",
+      "title": "Data geometry (scientific-machine-learning)",
+      "problem_space": "scientific-machine-learning",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Machine-readable slice of data regimes and representational assumptions, cross-linked with the overview.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/scientific-machine-learning/evidence",
+      "path": "docs/problem-space/scientific-machine-learning/evidence.md",
+      "title": "Executable evidence (scientific-machine-learning)",
+      "problem_space": "scientific-machine-learning",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "benchmark",
+      "summary": "Minimal in-repo pointers to examples, benchmarks, experiments, and notebooks.",
+      "evidence_links": ""
+    },
+    {
+      "id": "problem-space/scientific-machine-learning/index",
+      "path": "docs/problem-space/scientific-machine-learning/index.md",
+      "title": "Scientific ML — problem specification",
+      "tags": "[problem-space, scientific-ml, constraints]",
+      "problem_space": "scientific-machine-learning",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Scientific ML — problem specification",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/scientific-simulation/candidate-methods",
+      "path": "docs/problem-space/scientific-simulation/candidate-methods.md",
+      "title": "Candidate methods (scientific simulation)",
+      "problem_space": "scientific-simulation",
+      "roles": "",
+      "type": "method-analysis",
+      "summary": "Classical solvers with learned residual corrections, PINNs, and neural operators for physically consistent learning.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/scientific-simulation/constraints",
+      "path": "docs/problem-space/scientific-simulation/constraints.md",
+      "title": "Engineering constraints (scientific-simulation)",
+      "problem_space": "scientific-simulation",
+      "data_geometry": "[]",
+      "constraints": "",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "system-design",
+      "summary": "Operational constraints for simulation-heavy workloads (accuracy targets, HPC budgets, verification loops).",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/scientific-simulation/data-geometry",
+      "path": "docs/problem-space/scientific-simulation/data-geometry.md",
+      "title": "Data geometry (scientific-simulation)",
+      "problem_space": "scientific-simulation",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Machine-readable slice of data regimes and representational assumptions, cross-linked with the overview.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/scientific-simulation/evidence",
+      "path": "docs/problem-space/scientific-simulation/evidence.md",
+      "title": "Executable evidence (scientific-simulation)",
+      "problem_space": "scientific-simulation",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "benchmark",
+      "summary": "Minimal in-repo pointers to examples, benchmarks, experiments, and notebooks.",
+      "evidence_links": ""
+    },
+    {
+      "id": "problem-space/scientific-simulation/failure-regions",
+      "path": "docs/problem-space/scientific-simulation/failure-regions.md",
+      "title": "Failure regions (scientific-simulation)",
+      "problem_space": "scientific-simulation",
+      "roles": "",
+      "type": "method-analysis",
+      "summary": "Physics-consistency breaches, unstable learned corrections, and boundary violations.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/scientific-simulation/index",
+      "path": "docs/problem-space/scientific-simulation/index.md",
+      "title": "Scientific simulation (problem space)",
+      "tags": "[problem-space, simulation, scientific-ml]",
+      "problem_space": "scientific-simulation",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Fields, meshes, and PDE-style problems where physical consistency and conservation matter.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/sequential-modeling/candidate-methods",
+      "path": "docs/problem-space/sequential-modeling/candidate-methods.md",
+      "title": "Candidate methods",
+      "problem_space": "sequential-modeling",
+      "roles": "",
+      "type": "method-analysis",
+      "summary": "Consolidated candidate methods for the sequential-modeling problem family.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/sequential-modeling/constraints",
+      "path": "docs/problem-space/sequential-modeling/constraints.md",
+      "title": "Engineering constraints (sequential-modeling)",
+      "problem_space": "sequential-modeling",
+      "data_geometry": "[]",
+      "constraints": "",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "system-design",
+      "summary": "Operational constraint hub for this problem family; authoritative vocabulary under engineering-constraints/.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/sequential-modeling/data-geometry",
+      "path": "docs/problem-space/sequential-modeling/data-geometry.md",
+      "title": "Data geometry (sequential-modeling)",
+      "problem_space": "sequential-modeling",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Machine-readable slice of data regimes and representational assumptions, cross-linked with the overview.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/sequential-modeling/evidence",
+      "path": "docs/problem-space/sequential-modeling/evidence.md",
+      "title": "Executable evidence (sequential-modeling)",
+      "problem_space": "sequential-modeling",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "benchmark",
+      "summary": "Minimal in-repo pointers to examples, benchmarks, experiments, and notebooks.",
+      "evidence_links": ""
+    },
+    {
+      "id": "problem-space/sequential-modeling/failure-regions",
+      "path": "docs/problem-space/sequential-modeling/failure-regions.md",
+      "title": "Failure regions",
+      "problem_space": "sequential-modeling",
+      "roles": "",
+      "type": "method-analysis",
+      "summary": "Consolidated failure regions for the sequential-modeling problem family.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/sequential-modeling/index",
+      "path": "docs/problem-space/sequential-modeling/index.md",
+      "title": "Sequential modelling (problem space)",
+      "tags": "[problem-space, sequence, time-series]",
+      "roles": "",
+      "domain": "null",
+      "problem_space": "sequential-modeling",
+      "type": "method-analysis",
+      "summary": "Maps ordered-dependence problems to data regimes, engineering constraints, and sequence method families (RNN, CNN, Transformer) plus canonical failure modes."
+    },
+    {
+      "id": "problem-space/small-data-learning/candidate-methods",
+      "path": "docs/problem-space/small-data-learning/candidate-methods.md",
+      "title": "Candidate methods",
+      "problem_space": "small-data-learning",
+      "roles": "",
+      "type": "method-analysis",
+      "summary": "Consolidated candidate methods for the small-data-learning problem family.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/small-data-learning/constraints",
+      "path": "docs/problem-space/small-data-learning/constraints.md",
+      "title": "Engineering constraints (small-data-learning)",
+      "problem_space": "small-data-learning",
+      "data_geometry": "[]",
+      "constraints": "",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "system-design",
+      "summary": "Operational constraints for scarce-label regimes (grouped validation, labelling cost, audit trails).",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/small-data-learning/data-geometry",
+      "path": "docs/problem-space/small-data-learning/data-geometry.md",
+      "title": "Data geometry (small-data-learning)",
+      "problem_space": "small-data-learning",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Machine-readable slice of data regimes and representational assumptions, cross-linked with the overview.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/small-data-learning/evidence",
+      "path": "docs/problem-space/small-data-learning/evidence.md",
+      "title": "Executable evidence (small-data-learning)",
+      "problem_space": "small-data-learning",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "benchmark",
+      "summary": "Minimal in-repo pointers to examples, benchmarks, experiments, and notebooks.",
+      "evidence_links": ""
+    },
+    {
+      "id": "problem-space/small-data-learning/failure-regions",
+      "path": "docs/problem-space/small-data-learning/failure-regions.md",
+      "title": "Failure regions",
+      "problem_space": "small-data-learning",
+      "roles": "",
+      "type": "method-analysis",
+      "summary": "Consolidated failure regions for the small-data-learning problem family.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/small-data-learning/index",
+      "path": "docs/problem-space/small-data-learning/index.md",
+      "title": "Small-data learning (problem space)",
+      "tags": "[problem-space, small-data, scientific-ml]",
+      "problem_space": "small-data-learning",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Scarce labels, grouped sampling, and classical baselines that still dominate many deployments.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/small-data-learning/related-domains",
+      "path": "docs/problem-space/small-data-learning/related-domains.md",
+      "title": "Related domains (small-data learning)",
+      "problem_space": "small-data-learning",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Adjacent problem families that often intersect scarce-label tabular regimes.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/topology-sensitive-problems/candidate-methods",
+      "path": "docs/problem-space/topology-sensitive-problems/candidate-methods.md",
+      "title": "Candidate methods (topology-sensitive-problems)",
+      "problem_space": "topology-sensitive-problems",
+      "roles": "",
+      "type": "method-analysis",
+      "summary": "Equivariant networks, geometric descriptors plus tree models, and shallow GNN baselines.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/topology-sensitive-problems/constraints",
+      "path": "docs/problem-space/topology-sensitive-problems/constraints.md",
+      "title": "Engineering constraints (topology-sensitive-problems)",
+      "problem_space": "topology-sensitive-problems",
+      "data_geometry": "[]",
+      "constraints": "",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "system-design",
+      "summary": "Operational constraint hub for this problem family; authoritative vocabulary under engineering-constraints/.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/topology-sensitive-problems/data-geometry",
+      "path": "docs/problem-space/topology-sensitive-problems/data-geometry.md",
+      "title": "Data geometry (topology-sensitive-problems)",
+      "problem_space": "topology-sensitive-problems",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Machine-readable slice of data regimes and representational assumptions, cross-linked with the overview.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/topology-sensitive-problems/evidence",
+      "path": "docs/problem-space/topology-sensitive-problems/evidence.md",
+      "title": "Executable evidence (topology-sensitive-problems)",
+      "problem_space": "topology-sensitive-problems",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "benchmark",
+      "summary": "Minimal in-repo pointers to examples, benchmarks, experiments, and notebooks.",
+      "evidence_links": ""
+    },
+    {
+      "id": "problem-space/topology-sensitive-problems/failure-regions",
+      "path": "docs/problem-space/topology-sensitive-problems/failure-regions.md",
+      "title": "Failure regions (topology-sensitive-problems)",
+      "problem_space": "topology-sensitive-problems",
+      "roles": "",
+      "type": "method-analysis",
+      "summary": "Symmetry-breaking serialisations and unstable geometric estimators.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/topology-sensitive-problems/index",
+      "path": "docs/problem-space/topology-sensitive-problems/index.md",
+      "title": "Topology-sensitive problems (problem space)",
+      "tags": "[problem-space, topology, geometry]",
+      "problem_space": "topology-sensitive-problems",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Predictions hinge on cycles, connectivity, symmetry, or geometry—not scalar summaries alone.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/uncertainty-aware-learning/candidate-methods",
+      "path": "docs/problem-space/uncertainty-aware-learning/candidate-methods.md",
+      "title": "Candidate methods (uncertainty-aware-learning)",
+      "problem_space": "uncertainty-aware-learning",
+      "roles": "",
+      "type": "method-analysis",
+      "summary": "Ensembles, Bayesian approximations, temperature scaling, and hybrid rule/retrieval fallbacks.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/uncertainty-aware-learning/constraints",
+      "path": "docs/problem-space/uncertainty-aware-learning/constraints.md",
+      "title": "Engineering constraints (uncertainty-aware-learning)",
+      "problem_space": "uncertainty-aware-learning",
+      "data_geometry": "[]",
+      "constraints": "",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "system-design",
+      "summary": "Operational constraints for uncertainty-aware systems (monitoring, abstention policies, calibration budgets).",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/uncertainty-aware-learning/data-geometry",
+      "path": "docs/problem-space/uncertainty-aware-learning/data-geometry.md",
+      "title": "Data geometry (uncertainty-aware-learning)",
+      "problem_space": "uncertainty-aware-learning",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Machine-readable slice of data regimes and representational assumptions, cross-linked with the overview.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/uncertainty-aware-learning/evidence",
+      "path": "docs/problem-space/uncertainty-aware-learning/evidence.md",
+      "title": "Executable evidence (uncertainty-aware-learning)",
+      "problem_space": "uncertainty-aware-learning",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "benchmark",
+      "summary": "Minimal in-repo pointers to examples, benchmarks, experiments, and notebooks.",
+      "evidence_links": ""
+    },
+    {
+      "id": "problem-space/uncertainty-aware-learning/failure-regions",
+      "path": "docs/problem-space/uncertainty-aware-learning/failure-regions.md",
+      "title": "Failure regions (uncertainty-aware-learning)",
+      "problem_space": "uncertainty-aware-learning",
+      "roles": "",
+      "type": "method-analysis",
+      "summary": "Miscalibration, over-confident ensembles, and OOD blind spots.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "problem-space/uncertainty-aware-learning/index",
+      "path": "docs/problem-space/uncertainty-aware-learning/index.md",
+      "title": "Uncertainty-aware learning (problem space)",
+      "tags": "[problem-space, uncertainty]",
+      "problem_space": "uncertainty-aware-learning",
+      "data_geometry": "[]",
+      "constraints": "[]",
+      "failure_modes": "[]",
+      "candidate_methods": "[]",
+      "roles": "",
+      "type": "data-definition",
+      "summary": "Problem space for calibrated probabilities, OOD detection, and decision-critical uncertainty.",
+      "evidence_links": "[]"
+    },
+    {
+      "id": "scientific-ml/experimental-design-loops",
+      "path": "docs/scientific-ml/experimental-design-loops.md",
+      "title": "Simulation–experiment closed loop",
+      "tags": "[scientific-ml, experiment]"
+    },
+    {
+      "id": "scientific-ml/index",
+      "path": "docs/scientific-ml/index.md",
+      "title": "Scientific ML (stable URL stub)",
+      "description": "Short hub; canonical narrative lives under validation/ and problem-space/."
+    },
+    {
+      "id": "scientific-ml/inverse-problems",
+      "path": "docs/scientific-ml/inverse-problems.md",
+      "title": "Inverse problems — ill-posedness and measurement interface",
+      "tags": "[scientific-ml, inverse]"
+    },
+    {
+      "id": "scientific-ml/pde-and-operator-learning",
+      "path": "docs/scientific-ml/pde-and-operator-learning.md",
+      "title": "PDE and operator-learning problems — representation interface",
+      "tags": "[scientific-ml, pde]"
+    },
+    {
+      "id": "validation/index",
+      "path": "docs/validation/index.md",
+      "title": "Validation (moved)",
+      "description": "This entry point has moved to the Evidence hub."
+    }
+  ]
+}

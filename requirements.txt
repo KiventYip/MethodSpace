@@ -1,0 +1,2 @@
+# Editable install for examples (MkDocs 见 requirements-docs.txt)
+-e .

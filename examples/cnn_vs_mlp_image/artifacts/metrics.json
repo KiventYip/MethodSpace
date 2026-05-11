@@ -1,0 +1,14 @@
+{
+  "sklearn_mlp_on_flattened": {
+    "train_acc": 1.0,
+    "val_acc": 0.9722222222222222
+  },
+  "torch_cnn": {
+    "train_acc": 0.6889352818371608,
+    "val_acc": 0.6194444444444445
+  },
+  "torch_flat_mlp": {
+    "train_acc": 0.9798190675017397,
+    "val_acc": 0.95
+  }
+}

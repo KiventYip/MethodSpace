@@ -1,0 +1,25 @@
+# Reserved: problem–method–constraint–failure–example link pattern (for future tooling).
+# Field names are provisional and should be versioned as the schema evolves.
+
+definitions:
+  ProblemMethodLink:
+    type: object
+    required: [problem_slug, method_slugs]
+    properties:
+      problem_slug:
+        type: string
+        description: Slug aligned with a page under docs/problem-space
+      method_slugs:
+        type: array
+        items: { type: string }
+      constraints:
+        type: array
+        items: { type: string }
+      failure_mode_slugs:
+        type: array
+        items: { type: string }
+      example_path:
+        type: string
+        description: Relative path within the repo to examples/ or benchmarks/
+      notes:
+        type: string

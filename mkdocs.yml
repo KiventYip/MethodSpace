@@ -1,0 +1,159 @@
+site_name: MethodSpace
+site_description: Problem-first atlas of ML methods with executable evidence hooks
+site_url: https://your-org.github.io/MethodSpace/
+repo_url: https://github.com/your-org/MethodSpace
+repo_name: MethodSpace
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+# Gitignore-style patterns relative to docs/. Excluded sources are omitted from build and strict link checks.
+exclude_docs: |
+  problem-space/topology-sensitive-problems/**
+  problem-space/scientific-machine-learning/**
+  problem-space/sequential-modeling/**
+  scientific-ml/**
+  llm-systems/**
+  engineering-constraints/**
+  domain-applications/**
+  ontology/**
+  glossary/**
+  methods/**
+  failure-cases/**
+  validation/**
+  decision-protocols/small-data-regime.md
+  philosophy/non-goals.md
+  philosophy/contributor-roles.md
+  philosophy/methodspace-v01-design.md
+  philosophy/atlas-principles.md
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Problem space:
+      - problem-space/index.md
+      - Small-data learning:
+          - Overview: problem-space/small-data-learning/index.md
+          - Data geometry: problem-space/small-data-learning/data-geometry.md
+          - Constraints: problem-space/small-data-learning/constraints.md
+          - Failure regions: problem-space/small-data-learning/failure-regions.md
+          - Candidate methods: problem-space/small-data-learning/candidate-methods.md
+          - Evidence: problem-space/small-data-learning/evidence.md
+          - Related domains: problem-space/small-data-learning/related-domains.md
+      - Graph-structured data:
+          - Overview: problem-space/graph-structured-data/index.md
+          - Invariances: problem-space/graph-structured-data/invariances.md
+          - Constraints: problem-space/graph-structured-data/constraints.md
+          - Failure regions: problem-space/graph-structured-data/failure-regions.md
+          - Candidate methods: problem-space/graph-structured-data/candidate-methods.md
+          - Evidence: problem-space/graph-structured-data/evidence.md
+      - Long-context reasoning:
+          - Overview: problem-space/long-context-reasoning/index.md
+          - Data geometry: problem-space/long-context-reasoning/data-geometry.md
+          - Constraints: problem-space/long-context-reasoning/constraints.md
+          - Evidence: problem-space/long-context-reasoning/evidence.md
+          - Failure regions: problem-space/long-context-reasoning/failure-regions.md
+          - Candidate methods: problem-space/long-context-reasoning/candidate-methods.md
+      - Uncertainty-aware learning:
+          - Overview: problem-space/uncertainty-aware-learning/index.md
+          - Data geometry: problem-space/uncertainty-aware-learning/data-geometry.md
+          - Constraints: problem-space/uncertainty-aware-learning/constraints.md
+          - Evidence: problem-space/uncertainty-aware-learning/evidence.md
+          - Failure regions: problem-space/uncertainty-aware-learning/failure-regions.md
+          - Candidate methods: problem-space/uncertainty-aware-learning/candidate-methods.md
+      - Low-latency inference:
+          - Overview: problem-space/low-latency-inference/index.md
+          - Data geometry: problem-space/low-latency-inference/data-geometry.md
+          - Constraints: problem-space/low-latency-inference/constraints.md
+          - Evidence: problem-space/low-latency-inference/evidence.md
+          - Failure regions: problem-space/low-latency-inference/failure-regions.md
+          - Candidate methods: problem-space/low-latency-inference/candidate-methods.md
+      - Retrieval-intensive systems:
+          - Overview: problem-space/retrieval-intensive-systems/index.md
+          - Data geometry: problem-space/retrieval-intensive-systems/data-geometry.md
+          - Constraints: problem-space/retrieval-intensive-systems/constraints.md
+          - Evidence: problem-space/retrieval-intensive-systems/evidence.md
+          - Failure regions: problem-space/retrieval-intensive-systems/failure-regions.md
+          - Candidate methods: problem-space/retrieval-intensive-systems/candidate-methods.md
+      - Scientific simulation:
+          - Overview: problem-space/scientific-simulation/index.md
+          - Data geometry: problem-space/scientific-simulation/data-geometry.md
+          - Constraints: problem-space/scientific-simulation/constraints.md
+          - Evidence: problem-space/scientific-simulation/evidence.md
+          - Failure regions: problem-space/scientific-simulation/failure-regions.md
+          - Candidate methods: problem-space/scientific-simulation/candidate-methods.md
+      - Multimodal learning:
+          - Overview: problem-space/multimodal-learning/index.md
+          - Data geometry: problem-space/multimodal-learning/data-geometry.md
+          - Constraints: problem-space/multimodal-learning/constraints.md
+          - Evidence: problem-space/multimodal-learning/evidence.md
+          - Failure regions: problem-space/multimodal-learning/failure-regions.md
+          - Candidate methods: problem-space/multimodal-learning/candidate-methods.md
+  - Decision protocols:
+      - decision-protocols/index.md
+      - Method selection: decision-protocols/method-selection.md
+      - Constraint trade-offs: decision-protocols/constraint-tradeoffs.md
+      - Failure analysis: decision-protocols/failure-analysis.md
+      - Model routing: decision-protocols/model-routing.md
+      - Baseline-first principle: decision-protocols/baseline-first-principle.md
+      - Scientific ML selection: decision-protocols/scientific-ml-selection.md
+  - Evidence:
+      - evidence/index.md
+      - Experiments: evidence/experiments.md
+      - Benchmarks: evidence/benchmarks.md
+      - Case studies: evidence/case-studies.md
+      - Reproducibility: evidence/reproducibility.md
+  - Philosophy:
+      - philosophy/index.md
+      - Core principles: philosophy/core-principles.md
+      - Ontology: philosophy/ontology.md
+      - Anti-patterns: philosophy/anti-patterns.md
+      - Failure-first thinking: philosophy/failure-first-thinking.md
+      - Why MethodSpace: philosophy/why-methodspace.md
+  - Contribute:
+      - contribute/index.md
+      - Contributor roles: contribute/contributor-roles.md
+      - Metadata schema: contribute/metadata-schema.md
+      - Evidence standards: contribute/evidence-standards.md
+      - Domain scientist guide: contribute/domain-scientist-guide.md
+      - ML engineer guide: contribute/ml-engineer-guide.md
+      - Systems engineer guide: contribute/systems-engineer-guide.md

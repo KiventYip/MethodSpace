@@ -1,0 +1,13 @@
+---
+description: After docs or nav edits, verify MethodSpace philosophy alignment (not prose quality).
+globs: docs/**/*.md
+alwaysApply: false
+---
+
+# MethodSpace documentation change gate
+
+For substantive edits to matched files: run a **delta** pass using the project skill **methodspace-philosophy-audit** (or apply the same checks manually), focusing on whether the change preserves **problem-first** information architecture and does not slide toward tutorial, encyclopedia, or leaderboard defaults.
+
+Also treat edits to `mkdocs.yml` as in scope even if this rule does not auto-attach—invoke the audit when navigation changes.
+
+This gate **does not** replace metadata and role conventions in `.cursor/rules/methodspace-system-context.mdc` (or the equivalent English `.cursor/rules/methodspace-system-context-en.mdc`); it adds an IA and philosophy lens.

@@ -1,0 +1,5 @@
+matrix_sizes: [256, 512]
+batch_sizes: [1, 8, 32]
+warmup_steps: 5
+measure_steps: 30
+seed: 0

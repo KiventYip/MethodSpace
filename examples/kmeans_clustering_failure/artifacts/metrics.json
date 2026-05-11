@@ -1,0 +1,28 @@
+[
+  {
+    "name": "raw_wrong_k",
+    "ari": 0.38269702680290557,
+    "inertia": 4819.1603810569995,
+    "n_clusters": 2,
+    "scaled": false
+  },
+  {
+    "name": "raw_right_k",
+    "ari": 0.38779311570140595,
+    "inertia": 2441.945592218043,
+    "n_clusters": 3,
+    "scaled": false
+  },
+  {
+    "name": "scaled_right_k",
+    "ari": 0.7944671953177338,
+    "inertia": 348.73262226345827,
+    "n_clusters": 3,
+    "scaled": true
+  },
+  {
+    "name": "raw_ninit1_seed_sweep",
+    "ari_mean": 0.39177953408216143,
+    "ari_std": 0.0044828938134495126
+  }
+]

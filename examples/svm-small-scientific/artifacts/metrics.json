@@ -1,0 +1,18 @@
+{
+  "scores": {
+    "svm_rbf": {
+      "train_acc": 0.9777777777777777,
+      "val_acc": 0.8333333333333334
+    },
+    "svm_linear": {
+      "train_acc": 0.8944444444444445,
+      "val_acc": 0.7333333333333333
+    },
+    "logreg": {
+      "train_acc": 0.9,
+      "val_acc": 0.75
+    }
+  },
+  "n_train": 180,
+  "n_val": 60
+}

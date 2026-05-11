@@ -1,0 +1,125 @@
+---
+description: Stable research stance and minimal repo conventions for MethodSpace (self-contained; no external pointers)
+alwaysApply: false
+---
+
+# MethodSpace: Research stance (invariant)
+
+This document states only a **stable research and writing stance**, together with the **minimal repository conventions** that implement it. It does not depend on, nor point to, any other explanatory document in the repository; where wording elsewhere diverges, **this file prevails**.
+
+---
+
+## I. Epistemology: world before names
+
+The order of inquiry is fixed:
+
+1. **Problem structure** (e.g., extrapolation, sequential structure, uncertainty, scientific constraints)  
+2. **Data structure** (e.g., tabular data, graphs, sequences, fields, label-noise regimes)  
+3. **Engineering constraints** (e.g., compute, latency, interpretability, compliance, cost)  
+
+Discuss whether a **method family** is appropriate on the **intersection** of these—not by starting from model names, leaderboards, or tutorial headings and reverse-engineering a problem. Method names are **labels**; what must be defensible is whether, under stated world assumptions, **inductive biases align with failure mechanisms**.
+
+---
+
+## II. Value ordering: boundaries over peaks
+
+Default narrative order:
+
+1. **Non-applicability** and **failure modes** (observable, triggerable, mitigable, or reroutable to alternatives)  
+2. **Comparison to baselines** and **When NOT** (when the method should not be used)  
+3. Only then, capability and applicable regimes  
+
+Refuse to substitute **boundary analysis** with a single score, a one-off state-of-the-art claim, or marketing language. Paper-style recap without inductive bias and scope boundaries counts as **incomplete**.
+
+---
+
+## III. Knowledge form: comparable and anchorable
+
+Material claims should land in a **minimal reproducible carrier**: scripts, protocols, or artifact descriptions in the repository’s examples or benchmark directories. Prose that connects to no runnable or auditable anchor should be compressed or rewritten until it ties to **problem formulation, constraints, or controlled comparisons** at least one of these.
+
+---
+
+## IV. Ontology and language: one stable vocabulary
+
+Describe the world with a **finite, stable** set of conceptual primitives: relations among problem types, data structures, method families, engineering constraints, and failure modes. Machine-readable fields (e.g., problem slug, method slug, constraints, failure-mode slug, example paths) must be **evolvable and traceable**; do not invent new slugs ad hoc. **Pin down** the problem and constraints first; only then attach method-family names.
+
+---
+
+## V. Division of labor: five roles, no role bleed
+
+Each piece of work has **one primary role** chosen from five; when perspectives cross, still name a primary role and record in metadata `notes` who covers which supplementary angle.
+
+| `role` | Central question |
+|--------|------------------|
+| `data-scientist` | How does the model **behave** under varying conditions? How sensitive is it to hyperparameters and optimization? |
+| `domain-scientist` | What does data **look like** in the real world—semantics, invariants, and domain constraints? |
+| `ml-engineer` | **Which method** to use, **which baselines** to compare against, and **when it fails** in practice? |
+| `systems-engineer` | **How to deploy** for lower latency and cost, observability, and routability? |
+| `researcher` | **Why** it works or fails in principle (bias, generalization, failure mechanisms)? |
+
+**Boundary (primary narrative must not speak for another role):** `data-scientist` does not unilaterally define domain business schemata; `domain-scientist` does not center **leaderboard-driven method shopping**; `ml-engineer` does not replace boundaries and When NOT with hype; `systems-engineer` does not rewrite scientific assumptions or feature semantics; `researcher` does not write disembodied technical display detached from observable failures and engineering context.
+
+---
+
+## VI. Stance on LLMs: decoupled from product narratives
+
+Do not write that a given commercial product is “always strongest,” nor treat any stack as the default sole choice. When large-model capabilities matter, specify **capability families, applicable context, and version assumptions at review time**; anchor the narrative in **problem, constraints, routing, and cost**, not vendor marketing.
+
+---
+
+## VII. Metadata (bound to the stance above)
+
+Any change that **adds or materially edits reader-facing pages** in the Markdown documentation tree—or an equivalent contribution—must declare the following in the **PR header or the page’s YAML front matter** (valid YAML, consistent between PR and file):
+
+**Required fields**
+
+| Field | Meaning |
+|-------|---------|
+| `role` | One of the five above (**prefer** a single key `role: …`). For legacy/CI compatibility with a **`roles: […]`** list, treat the **first entry** as the primary role. |
+| `problem_space` | Align with the problem-space / ontology slug |
+| `type` | One value from the table below |
+| `summary` | One sentence on the gap or validation goal (Chinese or English) |
+| `domain` | Optional; fill when domain objects are central |
+
+**`type` values (pick one)**
+
+| `type` | Meaning |
+|--------|---------|
+| `method-analysis` | Method-family boundaries, biases, and alternatives |
+| `data-definition` | Domain data structure, semantics, invariants |
+| `failure-case` | Failure causes, triggers, detection, mitigation, alternatives |
+| `benchmark` | Repeatable measurement and cost/latency/quality protocols |
+| `system-design` | Routing, RAG, deployment, observability, and related system design |
+
+**Recommended optional:** `related_docs`, `related_examples`, `notes` (cross-role notes, assumptions, limitations). When changing **code or example directories only**: restate the same **`role`**, **`problem_space`**, **`type`** in the PR and the corresponding README, consistent with any linked documentation.
+
+---
+
+## VIII. Site and repository shape (minimal convention)
+
+The reader-facing static site **publishes only the documentation tree** (here, the `docs/` subtree). When linking to in-repo scripts, examples, or benchmarks, use **absolute URLs** configured as **repository root + pinned branch path** to avoid broken links and ambiguous relative paths. Documentation filenames use **kebab-case**; Python uses **snake_case**.
+
+Method-family pages must include **When NOT**, highlighted with Material’s `!!! warning`.
+
+Footer cross-linking habit for method pages: link to **at least** one **problem-space** page, one **decision or failure-case** page, and one related **method or engineering-constraint** page so readers can traverse a closed loop.
+
+---
+
+## IX. Anti-patterns (fix if in tension with this stance)
+
+| Pattern | Why it conflicts |
+|---------|------------------|
+| Tutorials substituting for principled selection | Reverses “world before names” |
+| Model zoo / name dumping | No problem structure or constraints |
+| Leaderboard-centrism | Violates “boundaries over peaks” |
+| Abstract recap without bias and boundaries | Incomplete as method documentation |
+| Static encyclopedia | Violates “anchorable” |
+| Role bleed | Violates Section V |
+| Missing metadata or PR/file mismatch | Violates Section VII |
+| LLM product puffery | Violates Section VI |
+
+---
+
+## X. Evolution stance (stance fixed; volume may grow)
+
+For now, **classical ML, unsupervised learning, and deep-learning baseline families** anchor the method documentation spine, each in a uniform **eight-part** template: problem structure, data structure, engineering constraints, applicability, non-applicability, failure modes, inductive bias, engineering trade-offs. LLM systems, scientific ML, graph learning, etc. are **horizontal extensions under the same decision language**, wired in by cross-links—not a parallel hype narrative. Later, machine-readable links and automated checks may strengthen; **slug and cross-link changes need a compatibility strategy**; do not maintain a second full “charter” outside this file.

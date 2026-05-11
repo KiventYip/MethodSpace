@@ -1,0 +1,2019 @@
+{
+  "edges": [
+    {
+      "from": "contribute/contributor-roles",
+      "to": "decision-protocols/model-routing",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/contributor-roles",
+      "to": "decision-protocols/failure-analysis",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/contributor-roles",
+      "to": "philosophy/core-principles",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/contributor-roles",
+      "to": "philosophy/anti-patterns",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/contributor-roles",
+      "to": "philosophy/ontology",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/domain-scientist-guide",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/domain-scientist-guide",
+      "to": "contribute/ml-engineer-guide",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/evidence-standards",
+      "to": "evidence/reproducibility",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/evidence-standards",
+      "to": "evidence/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/index",
+      "to": "philosophy/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/index",
+      "to": "contribute/contributor-roles",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/index",
+      "to": "contribute/metadata-schema",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/index",
+      "to": "contribute/evidence-standards",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/index",
+      "to": "contribute/domain-scientist-guide",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/index",
+      "to": "contribute/ml-engineer-guide",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/index",
+      "to": "contribute/systems-engineer-guide",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/index",
+      "to": "evidence/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/metadata-schema",
+      "to": "philosophy/ontology",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/ml-engineer-guide",
+      "to": "decision-protocols/method-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/ml-engineer-guide",
+      "to": "contribute/systems-engineer-guide",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/systems-engineer-guide",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/systems-engineer-guide",
+      "to": "decision-protocols/model-routing",
+      "rel": "links_to"
+    },
+    {
+      "from": "contribute/systems-engineer-guide",
+      "to": "contribute/ml-engineer-guide",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/baseline-first-principle",
+      "to": "problem-space/small-data-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/constraint-tradeoffs",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/constraint-tradeoffs",
+      "to": "decision-protocols/model-routing",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/constraint-tradeoffs",
+      "to": "contribute/evidence-standards",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/failure-analysis",
+      "to": "evidence/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/failure-analysis",
+      "to": "decision-protocols/method-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/failure-analysis",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/index",
+      "to": "decision-protocols/method-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/index",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/index",
+      "to": "decision-protocols/failure-analysis",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/index",
+      "to": "decision-protocols/model-routing",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/index",
+      "to": "decision-protocols/baseline-first-principle",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/index",
+      "to": "decision-protocols/scientific-ml-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/index",
+      "to": "evidence/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/index",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/index",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/method-selection",
+      "to": "problem-space/long-context-reasoning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/method-selection",
+      "to": "problem-space/small-data-learning/constraints",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/method-selection",
+      "to": "problem-space/low-latency-inference/constraints",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/method-selection",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/method-selection",
+      "to": "evidence/benchmarks",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/method-selection",
+      "to": "problem-space/scientific-simulation/constraints",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/method-selection",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/method-selection",
+      "to": "decision-protocols/baseline-first-principle",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/method-selection",
+      "to": "philosophy/core-principles",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/model-routing",
+      "to": "problem-space/low-latency-inference/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/model-routing",
+      "to": "problem-space/retrieval-intensive-systems/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/model-routing",
+      "to": "decision-protocols/method-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/scientific-ml-selection",
+      "to": "problem-space/scientific-simulation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "decision-protocols/small-data-regime",
+      "to": "problem-space/small-data-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "domain-applications/climate-and-weather",
+      "to": "problem-space/scientific-simulation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "domain-applications/climate-and-weather",
+      "to": "problem-space/uncertainty-aware-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "domain-applications/drug-discovery",
+      "to": "problem-space/graph-structured-data/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "domain-applications/drug-discovery",
+      "to": "scientific-ml/experimental-design-loops",
+      "rel": "links_to"
+    },
+    {
+      "from": "domain-applications/index",
+      "to": "domain-applications/materials-science",
+      "rel": "links_to"
+    },
+    {
+      "from": "domain-applications/index",
+      "to": "domain-applications/drug-discovery",
+      "rel": "links_to"
+    },
+    {
+      "from": "domain-applications/index",
+      "to": "domain-applications/climate-and-weather",
+      "rel": "links_to"
+    },
+    {
+      "from": "domain-applications/index",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "domain-applications/index",
+      "to": "validation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "domain-applications/materials-science",
+      "to": "problem-space/small-data-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/accuracy-and-quality-targets",
+      "to": "problem-space/multimodal-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/accuracy-and-quality-targets",
+      "to": "problem-space/retrieval-intensive-systems/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/accuracy-and-quality-targets",
+      "to": "engineering-constraints/data-scale-and-labeling",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/accuracy-and-quality-targets",
+      "to": "decision-protocols/small-data-regime",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/data-scale-and-labeling",
+      "to": "problem-space/small-data-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/data-scale-and-labeling",
+      "to": "engineering-constraints/observability-and-evaluation",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/gpu-memory-and-throughput",
+      "to": "engineering-constraints/latency-slo-and-batching",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/gpu-memory-and-throughput",
+      "to": "decision-protocols/small-data-regime",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/index",
+      "to": "validation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/index",
+      "to": "engineering-constraints/low-compute",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/index",
+      "to": "engineering-constraints/interpretability-requirements",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/index",
+      "to": "engineering-constraints/large-scale-training",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/index",
+      "to": "engineering-constraints/gpu-memory-and-throughput",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/index",
+      "to": "engineering-constraints/latency-slo-and-batching",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/index",
+      "to": "engineering-constraints/data-scale-and-labeling",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/index",
+      "to": "engineering-constraints/safety-and-compliance",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/index",
+      "to": "validation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/index",
+      "to": "decision-protocols/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/index",
+      "to": "problem-space/low-latency-inference/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/interpretability-requirements",
+      "to": "problem-space/uncertainty-aware-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/interpretability-requirements",
+      "to": "problem-space/scientific-machine-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/interpretability-requirements",
+      "to": "engineering-constraints/observability-and-evaluation",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/large-scale-training",
+      "to": "problem-space/long-context-reasoning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/large-scale-training",
+      "to": "llm-systems/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/large-scale-training",
+      "to": "engineering-constraints/gpu-memory-and-throughput",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/large-scale-training",
+      "to": "engineering-constraints/safety-and-compliance",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/latency-slo-and-batching",
+      "to": "problem-space/low-latency-inference/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/latency-slo-and-batching",
+      "to": "decision-protocols/model-routing",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/latency-slo-and-batching",
+      "to": "llm-systems/when-not-to-use-llms",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/latency-slo-and-batching",
+      "to": "engineering-constraints/gpu-memory-and-throughput",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/low-compute",
+      "to": "problem-space/small-data-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/low-compute",
+      "to": "problem-space/low-latency-inference/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/low-compute",
+      "to": "engineering-constraints/gpu-memory-and-throughput",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/low-compute",
+      "to": "decision-protocols/baseline-first-principle",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/observability-and-evaluation",
+      "to": "decision-protocols/baseline-first-principle",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/safety-and-compliance",
+      "to": "decision-protocols/method-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/safety-and-compliance",
+      "to": "methods/llm-systems/qwen",
+      "rel": "links_to"
+    },
+    {
+      "from": "engineering-constraints/safety-and-compliance",
+      "to": "llm-systems/rag-architecture",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/benchmarks",
+      "to": "decision-protocols/model-routing",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/benchmarks",
+      "to": "evidence/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/case-studies",
+      "to": "problem-space/small-data-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/case-studies",
+      "to": "problem-space/graph-structured-data/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/case-studies",
+      "to": "problem-space/retrieval-intensive-systems/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/case-studies",
+      "to": "decision-protocols/failure-analysis",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/experiments",
+      "to": "evidence/reproducibility",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/experiments",
+      "to": "evidence/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/index",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/index",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/index",
+      "to": "evidence/experiments",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/index",
+      "to": "evidence/benchmarks",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/index",
+      "to": "evidence/case-studies",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/index",
+      "to": "evidence/reproducibility",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/index",
+      "to": "decision-protocols/failure-analysis",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/index",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/index",
+      "to": "decision-protocols/model-routing",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/index",
+      "to": "problem-space/scientific-simulation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/index",
+      "to": "decision-protocols/scientific-ml-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/reproducibility",
+      "to": "contribute/evidence-standards",
+      "rel": "links_to"
+    },
+    {
+      "from": "evidence/reproducibility",
+      "to": "evidence/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "failure-cases/index",
+      "to": "evidence/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "failure-cases/index",
+      "to": "decision-protocols/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "failure-cases/index",
+      "to": "methods/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "failure-cases/index",
+      "to": "engineering-constraints/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "glossary/index",
+      "to": "glossary/terms",
+      "rel": "links_to"
+    },
+    {
+      "from": "glossary/index",
+      "to": "ontology/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "glossary/index",
+      "to": "index",
+      "rel": "links_to"
+    },
+    {
+      "from": "glossary/terms",
+      "to": "ontology/conceptual-map",
+      "rel": "links_to"
+    },
+    {
+      "from": "glossary/terms",
+      "to": "failure-cases/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "index",
+      "to": "contribute/metadata-schema",
+      "rel": "links_to"
+    },
+    {
+      "from": "index",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "index",
+      "to": "evidence/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "index",
+      "to": "decision-protocols/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "index",
+      "to": "philosophy/ontology",
+      "rel": "links_to"
+    },
+    {
+      "from": "index",
+      "to": "philosophy/anti-patterns",
+      "rel": "links_to"
+    },
+    {
+      "from": "index",
+      "to": "philosophy/core-principles",
+      "rel": "links_to"
+    },
+    {
+      "from": "index",
+      "to": "problem-space/small-data-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "index",
+      "to": "decision-protocols/baseline-first-principle",
+      "rel": "links_to"
+    },
+    {
+      "from": "llm-systems/cost-routing",
+      "to": "methods/llm-systems/claude-opus",
+      "rel": "links_to"
+    },
+    {
+      "from": "llm-systems/cost-routing",
+      "to": "engineering-constraints/latency-slo-and-batching",
+      "rel": "links_to"
+    },
+    {
+      "from": "llm-systems/cost-routing",
+      "to": "decision-protocols/method-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "llm-systems/index",
+      "to": "methods/llm-systems/claude-opus",
+      "rel": "links_to"
+    },
+    {
+      "from": "llm-systems/index",
+      "to": "decision-protocols/method-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "llm-systems/index",
+      "to": "llm-systems/rag-architecture",
+      "rel": "links_to"
+    },
+    {
+      "from": "llm-systems/index",
+      "to": "llm-systems/tool-use-and-agents",
+      "rel": "links_to"
+    },
+    {
+      "from": "llm-systems/index",
+      "to": "llm-systems/cost-routing",
+      "rel": "links_to"
+    },
+    {
+      "from": "llm-systems/index",
+      "to": "llm-systems/when-not-to-use-llms",
+      "rel": "links_to"
+    },
+    {
+      "from": "llm-systems/index",
+      "to": "problem-space/retrieval-intensive-systems/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "llm-systems/rag-architecture",
+      "to": "problem-space/retrieval-intensive-systems/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "llm-systems/rag-architecture",
+      "to": "engineering-constraints/observability-and-evaluation",
+      "rel": "links_to"
+    },
+    {
+      "from": "llm-systems/tool-use-and-agents",
+      "to": "llm-systems/when-not-to-use-llms",
+      "rel": "links_to"
+    },
+    {
+      "from": "llm-systems/tool-use-and-agents",
+      "to": "engineering-constraints/safety-and-compliance",
+      "rel": "links_to"
+    },
+    {
+      "from": "llm-systems/tool-use-and-agents",
+      "to": "methods/llm-systems/claude-opus",
+      "rel": "links_to"
+    },
+    {
+      "from": "llm-systems/when-not-to-use-llms",
+      "to": "decision-protocols/method-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "llm-systems/when-not-to-use-llms",
+      "to": "decision-protocols/method-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "llm-systems/when-not-to-use-llms",
+      "to": "problem-space/low-latency-inference/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "methods/index",
+      "to": "decision-protocols/method-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "methods/index",
+      "to": "problem-space/long-context-reasoning/candidate-methods",
+      "rel": "links_to"
+    },
+    {
+      "from": "methods/index",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "methods/index",
+      "to": "evidence/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "methods/index",
+      "to": "decision-protocols/failure-analysis",
+      "rel": "links_to"
+    },
+    {
+      "from": "methods/index",
+      "to": "engineering-constraints/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "methods/index",
+      "to": "philosophy/methodspace-v01-design",
+      "rel": "links_to"
+    },
+    {
+      "from": "methods/llm-systems/claude-opus",
+      "to": "problem-space/long-context-reasoning/candidate-methods",
+      "rel": "links_to"
+    },
+    {
+      "from": "methods/llm-systems/deepseek",
+      "to": "problem-space/long-context-reasoning/candidate-methods",
+      "rel": "links_to"
+    },
+    {
+      "from": "methods/llm-systems/gpt-4-1",
+      "to": "problem-space/long-context-reasoning/candidate-methods",
+      "rel": "links_to"
+    },
+    {
+      "from": "methods/llm-systems/qwen",
+      "to": "problem-space/long-context-reasoning/candidate-methods",
+      "rel": "links_to"
+    },
+    {
+      "from": "ontology/conceptual-map",
+      "to": "ontology/tags-and-facets",
+      "rel": "links_to"
+    },
+    {
+      "from": "ontology/conceptual-map",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "ontology/conceptual-map",
+      "to": "methods/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "ontology/index",
+      "to": "ontology/conceptual-map",
+      "rel": "links_to"
+    },
+    {
+      "from": "ontology/index",
+      "to": "ontology/tags-and-facets",
+      "rel": "links_to"
+    },
+    {
+      "from": "ontology/index",
+      "to": "ontology/metadata-schema",
+      "rel": "links_to"
+    },
+    {
+      "from": "ontology/index",
+      "to": "glossary/terms",
+      "rel": "links_to"
+    },
+    {
+      "from": "ontology/index",
+      "to": "decision-protocols/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "ontology/metadata-schema",
+      "to": "ontology/tags-and-facets",
+      "rel": "links_to"
+    },
+    {
+      "from": "ontology/tags-and-facets",
+      "to": "ontology/conceptual-map",
+      "rel": "links_to"
+    },
+    {
+      "from": "ontology/tags-and-facets",
+      "to": "failure-cases/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/anti-patterns",
+      "to": "philosophy/core-principles",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/anti-patterns",
+      "to": "decision-protocols/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/anti-patterns",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/atlas-principles",
+      "to": "philosophy/non-goals",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/atlas-principles",
+      "to": "ontology/conceptual-map",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/atlas-principles",
+      "to": "problem-space/small-data-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/contributor-roles",
+      "to": "contribute/contributor-roles",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/core-principles",
+      "to": "philosophy/anti-patterns",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/core-principles",
+      "to": "philosophy/ontology",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/core-principles",
+      "to": "problem-space/small-data-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/failure-first-thinking",
+      "to": "decision-protocols/failure-analysis",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/failure-first-thinking",
+      "to": "evidence/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/index",
+      "to": "philosophy/core-principles",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/index",
+      "to": "philosophy/anti-patterns",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/index",
+      "to": "philosophy/failure-first-thinking",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/index",
+      "to": "philosophy/ontology",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/index",
+      "to": "philosophy/why-methodspace",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/index",
+      "to": "index",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/index",
+      "to": "contribute/contributor-roles",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/methodspace-v01-design",
+      "to": "philosophy/atlas-principles",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/methodspace-v01-design",
+      "to": "philosophy/non-goals",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/methodspace-v01-design",
+      "to": "index",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/non-goals",
+      "to": "philosophy/atlas-principles",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/non-goals",
+      "to": "decision-protocols/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/non-goals",
+      "to": "methods/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/ontology",
+      "to": "contribute/metadata-schema",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/ontology",
+      "to": "contribute/metadata-schema",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/ontology",
+      "to": "philosophy/why-methodspace",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/why-methodspace",
+      "to": "philosophy/core-principles",
+      "rel": "links_to"
+    },
+    {
+      "from": "philosophy/why-methodspace",
+      "to": "contribute/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/graph-structured-data/candidate-methods",
+      "to": "problem-space/graph-structured-data/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/graph-structured-data/candidate-methods",
+      "to": "problem-space/graph-structured-data/invariances",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/graph-structured-data/constraints",
+      "to": "problem-space/graph-structured-data/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/graph-structured-data/constraints",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/graph-structured-data/constraints",
+      "to": "evidence/reproducibility",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/graph-structured-data/evidence",
+      "to": "problem-space/graph-structured-data/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/graph-structured-data/failure-regions",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/graph-structured-data/failure-regions",
+      "to": "problem-space/graph-structured-data/invariances",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/graph-structured-data/index",
+      "to": "problem-space/graph-structured-data/invariances",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/graph-structured-data/index",
+      "to": "problem-space/graph-structured-data/invariances",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/graph-structured-data/invariances",
+      "to": "problem-space/graph-structured-data/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/graph-structured-data/invariances",
+      "to": "philosophy/ontology",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/index",
+      "to": "problem-space/small-data-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/index",
+      "to": "problem-space/graph-structured-data/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/index",
+      "to": "problem-space/multimodal-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/index",
+      "to": "problem-space/long-context-reasoning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/index",
+      "to": "problem-space/uncertainty-aware-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/index",
+      "to": "problem-space/scientific-simulation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/index",
+      "to": "problem-space/low-latency-inference/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/index",
+      "to": "problem-space/retrieval-intensive-systems/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/index",
+      "to": "evidence/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/index",
+      "to": "decision-protocols/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/index",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/long-context-reasoning/candidate-methods",
+      "to": "problem-space/small-data-learning/candidate-methods",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/long-context-reasoning/candidate-methods",
+      "to": "decision-protocols/model-routing",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/long-context-reasoning/candidate-methods",
+      "to": "decision-protocols/method-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/long-context-reasoning/candidate-methods",
+      "to": "problem-space/retrieval-intensive-systems/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/long-context-reasoning/constraints",
+      "to": "problem-space/long-context-reasoning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/long-context-reasoning/constraints",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/long-context-reasoning/constraints",
+      "to": "evidence/reproducibility",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/long-context-reasoning/data-geometry",
+      "to": "problem-space/long-context-reasoning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/long-context-reasoning/data-geometry",
+      "to": "philosophy/ontology",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/long-context-reasoning/evidence",
+      "to": "problem-space/long-context-reasoning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/long-context-reasoning/failure-regions",
+      "to": "decision-protocols/method-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/long-context-reasoning/failure-regions",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/long-context-reasoning/failure-regions",
+      "to": "decision-protocols/method-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/long-context-reasoning/failure-regions",
+      "to": "problem-space/long-context-reasoning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/long-context-reasoning/index",
+      "to": "problem-space/long-context-reasoning/candidate-methods",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/long-context-reasoning/index",
+      "to": "problem-space/retrieval-intensive-systems/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/long-context-reasoning/index",
+      "to": "decision-protocols/method-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/low-latency-inference/candidate-methods",
+      "to": "problem-space/multimodal-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/low-latency-inference/candidate-methods",
+      "to": "problem-space/scientific-simulation/constraints",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/low-latency-inference/constraints",
+      "to": "problem-space/low-latency-inference/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/low-latency-inference/constraints",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/low-latency-inference/constraints",
+      "to": "evidence/reproducibility",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/low-latency-inference/data-geometry",
+      "to": "problem-space/low-latency-inference/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/low-latency-inference/data-geometry",
+      "to": "philosophy/ontology",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/low-latency-inference/evidence",
+      "to": "problem-space/low-latency-inference/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/low-latency-inference/failure-regions",
+      "to": "problem-space/low-latency-inference/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/low-latency-inference/failure-regions",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/low-latency-inference/index",
+      "to": "problem-space/low-latency-inference/constraints",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/low-latency-inference/index",
+      "to": "decision-protocols/model-routing",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/low-latency-inference/index",
+      "to": "decision-protocols/method-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/multimodal-learning/candidate-methods",
+      "to": "problem-space/multimodal-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/multimodal-learning/candidate-methods",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/multimodal-learning/constraints",
+      "to": "problem-space/multimodal-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/multimodal-learning/constraints",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/multimodal-learning/constraints",
+      "to": "evidence/reproducibility",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/multimodal-learning/data-geometry",
+      "to": "problem-space/multimodal-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/multimodal-learning/data-geometry",
+      "to": "philosophy/ontology",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/multimodal-learning/evidence",
+      "to": "problem-space/multimodal-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/multimodal-learning/failure-regions",
+      "to": "problem-space/multimodal-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/multimodal-learning/failure-regions",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/multimodal-learning/index",
+      "to": "problem-space/long-context-reasoning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/multimodal-learning/index",
+      "to": "evidence/reproducibility",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/retrieval-intensive-systems/candidate-methods",
+      "to": "problem-space/retrieval-intensive-systems/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/retrieval-intensive-systems/candidate-methods",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/retrieval-intensive-systems/constraints",
+      "to": "problem-space/retrieval-intensive-systems/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/retrieval-intensive-systems/constraints",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/retrieval-intensive-systems/constraints",
+      "to": "evidence/reproducibility",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/retrieval-intensive-systems/data-geometry",
+      "to": "problem-space/retrieval-intensive-systems/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/retrieval-intensive-systems/data-geometry",
+      "to": "philosophy/ontology",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/retrieval-intensive-systems/evidence",
+      "to": "problem-space/retrieval-intensive-systems/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/retrieval-intensive-systems/failure-regions",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/retrieval-intensive-systems/failure-regions",
+      "to": "evidence/reproducibility",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/retrieval-intensive-systems/index",
+      "to": "problem-space/long-context-reasoning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-machine-learning/candidate-methods",
+      "to": "scientific-ml/pde-and-operator-learning",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-machine-learning/candidate-methods",
+      "to": "problem-space/scientific-simulation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-machine-learning/candidate-methods",
+      "to": "problem-space/scientific-simulation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-machine-learning/candidate-methods",
+      "to": "decision-protocols/scientific-ml-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-machine-learning/constraints",
+      "to": "problem-space/scientific-machine-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-machine-learning/constraints",
+      "to": "engineering-constraints/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-machine-learning/constraints",
+      "to": "validation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-machine-learning/data-geometry",
+      "to": "problem-space/scientific-machine-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-machine-learning/data-geometry",
+      "to": "ontology/tags-and-facets",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-machine-learning/data-geometry",
+      "to": "ontology/conceptual-map",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-machine-learning/evidence",
+      "to": "problem-space/scientific-machine-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-machine-learning/index",
+      "to": "decision-protocols/scientific-ml-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-machine-learning/index",
+      "to": "decision-protocols/scientific-ml-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-machine-learning/index",
+      "to": "problem-space/scientific-simulation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-machine-learning/index",
+      "to": "validation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-machine-learning/index",
+      "to": "scientific-ml/pde-and-operator-learning",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-machine-learning/index",
+      "to": "scientific-ml/inverse-problems",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-simulation/candidate-methods",
+      "to": "decision-protocols/scientific-ml-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-simulation/candidate-methods",
+      "to": "problem-space/scientific-simulation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-simulation/candidate-methods",
+      "to": "problem-space/scientific-simulation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-simulation/candidate-methods",
+      "to": "problem-space/scientific-simulation/failure-regions",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-simulation/candidate-methods",
+      "to": "problem-space/scientific-simulation/constraints",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-simulation/candidate-methods",
+      "to": "decision-protocols/scientific-ml-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-simulation/constraints",
+      "to": "problem-space/scientific-simulation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-simulation/constraints",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-simulation/constraints",
+      "to": "evidence/reproducibility",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-simulation/data-geometry",
+      "to": "problem-space/scientific-simulation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-simulation/data-geometry",
+      "to": "philosophy/ontology",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-simulation/evidence",
+      "to": "problem-space/scientific-simulation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-simulation/failure-regions",
+      "to": "problem-space/scientific-simulation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-simulation/failure-regions",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/scientific-simulation/index",
+      "to": "decision-protocols/scientific-ml-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/sequential-modeling/candidate-methods",
+      "to": "engineering-constraints/observability-and-evaluation",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/sequential-modeling/candidate-methods",
+      "to": "engineering-constraints/safety-and-compliance",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/sequential-modeling/candidate-methods",
+      "to": "problem-space/sequential-modeling/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/sequential-modeling/candidate-methods",
+      "to": "problem-space/long-context-reasoning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/sequential-modeling/candidate-methods",
+      "to": "problem-space/sequential-modeling/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/sequential-modeling/candidate-methods",
+      "to": "decision-protocols/method-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/sequential-modeling/constraints",
+      "to": "problem-space/sequential-modeling/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/sequential-modeling/constraints",
+      "to": "engineering-constraints/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/sequential-modeling/constraints",
+      "to": "validation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/sequential-modeling/data-geometry",
+      "to": "problem-space/sequential-modeling/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/sequential-modeling/data-geometry",
+      "to": "ontology/tags-and-facets",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/sequential-modeling/data-geometry",
+      "to": "ontology/conceptual-map",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/sequential-modeling/evidence",
+      "to": "problem-space/sequential-modeling/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/sequential-modeling/failure-regions",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/sequential-modeling/failure-regions",
+      "to": "engineering-constraints/observability-and-evaluation",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/sequential-modeling/index",
+      "to": "problem-space/long-context-reasoning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/sequential-modeling/index",
+      "to": "decision-protocols/model-routing",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/candidate-methods",
+      "to": "problem-space/scientific-simulation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/candidate-methods",
+      "to": "problem-space/uncertainty-aware-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/candidate-methods",
+      "to": "evidence/benchmarks",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/candidate-methods",
+      "to": "decision-protocols/baseline-first-principle",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/candidate-methods",
+      "to": "problem-space/small-data-learning/constraints",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/candidate-methods",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/candidate-methods",
+      "to": "problem-space/scientific-simulation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/candidate-methods",
+      "to": "problem-space/uncertainty-aware-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/candidate-methods",
+      "to": "evidence/benchmarks",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/candidate-methods",
+      "to": "problem-space/small-data-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/candidate-methods",
+      "to": "decision-protocols/baseline-first-principle",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/candidate-methods",
+      "to": "problem-space/small-data-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/constraints",
+      "to": "problem-space/small-data-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/constraints",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/constraints",
+      "to": "evidence/reproducibility",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/data-geometry",
+      "to": "problem-space/small-data-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/data-geometry",
+      "to": "philosophy/ontology",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/evidence",
+      "to": "problem-space/small-data-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/failure-regions",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/failure-regions",
+      "to": "decision-protocols/baseline-first-principle",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/failure-regions",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/failure-regions",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/failure-regions",
+      "to": "decision-protocols/baseline-first-principle",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/index",
+      "to": "problem-space/scientific-simulation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/index",
+      "to": "problem-space/small-data-learning/related-domains",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/index",
+      "to": "decision-protocols/method-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/index",
+      "to": "decision-protocols/baseline-first-principle",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/related-domains",
+      "to": "problem-space/graph-structured-data/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/related-domains",
+      "to": "problem-space/scientific-simulation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/related-domains",
+      "to": "problem-space/multimodal-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/related-domains",
+      "to": "decision-protocols/method-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/small-data-learning/related-domains",
+      "to": "evidence/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/topology-sensitive-problems/candidate-methods",
+      "to": "problem-space/topology-sensitive-problems/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/topology-sensitive-problems/candidate-methods",
+      "to": "engineering-constraints/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/topology-sensitive-problems/constraints",
+      "to": "problem-space/topology-sensitive-problems/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/topology-sensitive-problems/constraints",
+      "to": "engineering-constraints/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/topology-sensitive-problems/constraints",
+      "to": "validation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/topology-sensitive-problems/data-geometry",
+      "to": "problem-space/topology-sensitive-problems/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/topology-sensitive-problems/data-geometry",
+      "to": "ontology/tags-and-facets",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/topology-sensitive-problems/data-geometry",
+      "to": "ontology/conceptual-map",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/topology-sensitive-problems/evidence",
+      "to": "problem-space/topology-sensitive-problems/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/topology-sensitive-problems/failure-regions",
+      "to": "problem-space/topology-sensitive-problems/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/topology-sensitive-problems/failure-regions",
+      "to": "engineering-constraints/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/topology-sensitive-problems/index",
+      "to": "problem-space/graph-structured-data/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/topology-sensitive-problems/index",
+      "to": "problem-space/scientific-simulation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/uncertainty-aware-learning/candidate-methods",
+      "to": "problem-space/uncertainty-aware-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/uncertainty-aware-learning/candidate-methods",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/uncertainty-aware-learning/constraints",
+      "to": "problem-space/uncertainty-aware-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/uncertainty-aware-learning/constraints",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/uncertainty-aware-learning/constraints",
+      "to": "evidence/reproducibility",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/uncertainty-aware-learning/data-geometry",
+      "to": "problem-space/uncertainty-aware-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/uncertainty-aware-learning/data-geometry",
+      "to": "philosophy/ontology",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/uncertainty-aware-learning/evidence",
+      "to": "problem-space/uncertainty-aware-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/uncertainty-aware-learning/failure-regions",
+      "to": "problem-space/uncertainty-aware-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/uncertainty-aware-learning/failure-regions",
+      "to": "decision-protocols/constraint-tradeoffs",
+      "rel": "links_to"
+    },
+    {
+      "from": "problem-space/uncertainty-aware-learning/index",
+      "to": "evidence/reproducibility",
+      "rel": "links_to"
+    },
+    {
+      "from": "scientific-ml/experimental-design-loops",
+      "to": "validation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "scientific-ml/experimental-design-loops",
+      "to": "engineering-constraints/data-scale-and-labeling",
+      "rel": "links_to"
+    },
+    {
+      "from": "scientific-ml/index",
+      "to": "validation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "scientific-ml/index",
+      "to": "scientific-ml/pde-and-operator-learning",
+      "rel": "links_to"
+    },
+    {
+      "from": "scientific-ml/index",
+      "to": "scientific-ml/inverse-problems",
+      "rel": "links_to"
+    },
+    {
+      "from": "scientific-ml/index",
+      "to": "scientific-ml/experimental-design-loops",
+      "rel": "links_to"
+    },
+    {
+      "from": "scientific-ml/index",
+      "to": "decision-protocols/scientific-ml-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "scientific-ml/inverse-problems",
+      "to": "validation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "scientific-ml/inverse-problems",
+      "to": "engineering-constraints/observability-and-evaluation",
+      "rel": "links_to"
+    },
+    {
+      "from": "scientific-ml/pde-and-operator-learning",
+      "to": "validation/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "scientific-ml/pde-and-operator-learning",
+      "to": "decision-protocols/scientific-ml-selection",
+      "rel": "links_to"
+    },
+    {
+      "from": "validation/index",
+      "to": "evidence/index",
+      "rel": "links_to"
+    }
+  ]
+}
