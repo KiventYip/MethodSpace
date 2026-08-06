@@ -1,6 +1,861 @@
 {
   "edges": [
     {
+      "from": "algorithms/classical/decision-tree",
+      "to": "algorithms/classical/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/decision-tree",
+      "to": "algorithms/classical/linear-regression",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/decision-tree",
+      "to": "algorithms/classical/logistic-regression",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/decision-tree",
+      "to": "algorithms/classical/random-forest",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/decision-tree",
+      "to": "algorithms/classical/gradient-boosting",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/decision-tree",
+      "to": "algorithms/classical/svm",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/decision-tree",
+      "to": "algorithms/classical/knn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/decision-tree",
+      "to": "algorithms/classical/naive-bayes",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/gradient-boosting",
+      "to": "algorithms/classical/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/gradient-boosting",
+      "to": "algorithms/classical/linear-regression",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/gradient-boosting",
+      "to": "algorithms/classical/logistic-regression",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/gradient-boosting",
+      "to": "algorithms/classical/decision-tree",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/gradient-boosting",
+      "to": "algorithms/classical/random-forest",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/gradient-boosting",
+      "to": "algorithms/classical/svm",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/gradient-boosting",
+      "to": "algorithms/classical/knn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/gradient-boosting",
+      "to": "algorithms/classical/naive-bayes",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/index",
+      "to": "algorithms/classical/linear-regression",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/index",
+      "to": "algorithms/classical/logistic-regression",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/index",
+      "to": "algorithms/classical/decision-tree",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/index",
+      "to": "algorithms/classical/random-forest",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/index",
+      "to": "algorithms/classical/gradient-boosting",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/index",
+      "to": "algorithms/classical/svm",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/index",
+      "to": "algorithms/classical/knn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/index",
+      "to": "algorithms/classical/naive-bayes",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/index",
+      "to": "algorithms/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/index",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/knn",
+      "to": "algorithms/classical/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/knn",
+      "to": "algorithms/classical/linear-regression",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/knn",
+      "to": "algorithms/classical/logistic-regression",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/knn",
+      "to": "algorithms/classical/decision-tree",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/knn",
+      "to": "algorithms/classical/random-forest",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/knn",
+      "to": "algorithms/classical/gradient-boosting",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/knn",
+      "to": "algorithms/classical/svm",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/knn",
+      "to": "algorithms/classical/naive-bayes",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/linear-regression",
+      "to": "algorithms/classical/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/linear-regression",
+      "to": "algorithms/classical/logistic-regression",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/linear-regression",
+      "to": "algorithms/classical/decision-tree",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/linear-regression",
+      "to": "algorithms/classical/random-forest",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/linear-regression",
+      "to": "algorithms/classical/gradient-boosting",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/linear-regression",
+      "to": "algorithms/classical/svm",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/linear-regression",
+      "to": "algorithms/classical/knn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/linear-regression",
+      "to": "algorithms/classical/naive-bayes",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/logistic-regression",
+      "to": "algorithms/classical/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/logistic-regression",
+      "to": "algorithms/classical/linear-regression",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/logistic-regression",
+      "to": "algorithms/classical/decision-tree",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/logistic-regression",
+      "to": "algorithms/classical/random-forest",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/logistic-regression",
+      "to": "algorithms/classical/gradient-boosting",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/logistic-regression",
+      "to": "algorithms/classical/svm",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/logistic-regression",
+      "to": "algorithms/classical/knn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/logistic-regression",
+      "to": "algorithms/classical/naive-bayes",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/naive-bayes",
+      "to": "algorithms/classical/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/naive-bayes",
+      "to": "algorithms/classical/linear-regression",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/naive-bayes",
+      "to": "algorithms/classical/logistic-regression",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/naive-bayes",
+      "to": "algorithms/classical/decision-tree",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/naive-bayes",
+      "to": "algorithms/classical/random-forest",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/naive-bayes",
+      "to": "algorithms/classical/gradient-boosting",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/naive-bayes",
+      "to": "algorithms/classical/svm",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/naive-bayes",
+      "to": "algorithms/classical/knn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/random-forest",
+      "to": "algorithms/classical/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/random-forest",
+      "to": "algorithms/classical/linear-regression",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/random-forest",
+      "to": "algorithms/classical/logistic-regression",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/random-forest",
+      "to": "algorithms/classical/decision-tree",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/random-forest",
+      "to": "algorithms/classical/gradient-boosting",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/random-forest",
+      "to": "algorithms/classical/svm",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/random-forest",
+      "to": "algorithms/classical/knn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/random-forest",
+      "to": "algorithms/classical/naive-bayes",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/svm",
+      "to": "algorithms/classical/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/svm",
+      "to": "algorithms/classical/linear-regression",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/svm",
+      "to": "algorithms/classical/logistic-regression",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/svm",
+      "to": "algorithms/classical/decision-tree",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/svm",
+      "to": "algorithms/classical/random-forest",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/svm",
+      "to": "algorithms/classical/gradient-boosting",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/svm",
+      "to": "algorithms/classical/knn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/classical/svm",
+      "to": "algorithms/classical/naive-bayes",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/autoencoder",
+      "to": "algorithms/deep-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/autoencoder",
+      "to": "algorithms/deep-learning/mlp",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/autoencoder",
+      "to": "algorithms/deep-learning/cnn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/autoencoder",
+      "to": "algorithms/deep-learning/rnn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/autoencoder",
+      "to": "algorithms/deep-learning/transformer",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/cnn",
+      "to": "algorithms/deep-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/cnn",
+      "to": "algorithms/deep-learning/mlp",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/cnn",
+      "to": "algorithms/deep-learning/rnn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/cnn",
+      "to": "algorithms/deep-learning/transformer",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/cnn",
+      "to": "algorithms/deep-learning/autoencoder",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/index",
+      "to": "algorithms/deep-learning/mlp",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/index",
+      "to": "algorithms/deep-learning/cnn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/index",
+      "to": "algorithms/deep-learning/rnn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/index",
+      "to": "algorithms/deep-learning/transformer",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/index",
+      "to": "algorithms/deep-learning/autoencoder",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/index",
+      "to": "algorithms/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/index",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/mlp",
+      "to": "algorithms/deep-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/mlp",
+      "to": "algorithms/deep-learning/cnn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/mlp",
+      "to": "algorithms/deep-learning/rnn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/mlp",
+      "to": "algorithms/deep-learning/transformer",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/mlp",
+      "to": "algorithms/deep-learning/autoencoder",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/rnn",
+      "to": "algorithms/deep-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/rnn",
+      "to": "algorithms/deep-learning/mlp",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/rnn",
+      "to": "algorithms/deep-learning/cnn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/rnn",
+      "to": "algorithms/deep-learning/transformer",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/rnn",
+      "to": "algorithms/deep-learning/autoencoder",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/transformer",
+      "to": "algorithms/deep-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/transformer",
+      "to": "algorithms/deep-learning/mlp",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/transformer",
+      "to": "algorithms/deep-learning/cnn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/transformer",
+      "to": "algorithms/deep-learning/rnn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/deep-learning/transformer",
+      "to": "algorithms/deep-learning/autoencoder",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/gat",
+      "to": "algorithms/graph-neural-networks/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/gat",
+      "to": "algorithms/graph-neural-networks/gcn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/gat",
+      "to": "algorithms/graph-neural-networks/graphsage",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/gat",
+      "to": "algorithms/graph-neural-networks/gin",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/gat",
+      "to": "problem-space/graph-structured-data/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/gcn",
+      "to": "algorithms/graph-neural-networks/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/gcn",
+      "to": "algorithms/graph-neural-networks/gat",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/gcn",
+      "to": "algorithms/graph-neural-networks/graphsage",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/gcn",
+      "to": "algorithms/graph-neural-networks/gin",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/gcn",
+      "to": "problem-space/graph-structured-data/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/gin",
+      "to": "algorithms/graph-neural-networks/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/gin",
+      "to": "algorithms/graph-neural-networks/gcn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/gin",
+      "to": "algorithms/graph-neural-networks/gat",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/gin",
+      "to": "algorithms/graph-neural-networks/graphsage",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/gin",
+      "to": "problem-space/graph-structured-data/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/graphsage",
+      "to": "algorithms/graph-neural-networks/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/graphsage",
+      "to": "algorithms/graph-neural-networks/gcn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/graphsage",
+      "to": "algorithms/graph-neural-networks/gat",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/graphsage",
+      "to": "algorithms/graph-neural-networks/gin",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/graphsage",
+      "to": "problem-space/graph-structured-data/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/index",
+      "to": "algorithms/graph-neural-networks/gcn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/index",
+      "to": "algorithms/graph-neural-networks/gat",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/index",
+      "to": "algorithms/graph-neural-networks/graphsage",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/index",
+      "to": "algorithms/graph-neural-networks/gin",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/index",
+      "to": "algorithms/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/graph-neural-networks/index",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/index",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/index",
+      "to": "algorithms/classical/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/index",
+      "to": "algorithms/deep-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/index",
+      "to": "algorithms/graph-neural-networks/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/index",
+      "to": "algorithms/unsupervised/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/index",
+      "to": "algorithms/reinforcement-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/index",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/index",
+      "to": "decision-protocols/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/index",
+      "to": "evidence/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/reinforcement-learning/dqn",
+      "to": "algorithms/reinforcement-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/reinforcement-learning/dqn",
+      "to": "algorithms/reinforcement-learning/ppo",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/reinforcement-learning/index",
+      "to": "algorithms/reinforcement-learning/dqn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/reinforcement-learning/index",
+      "to": "algorithms/reinforcement-learning/ppo",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/reinforcement-learning/index",
+      "to": "algorithms/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/reinforcement-learning/index",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/reinforcement-learning/ppo",
+      "to": "algorithms/reinforcement-learning/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/reinforcement-learning/ppo",
+      "to": "algorithms/reinforcement-learning/dqn",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/dbscan",
+      "to": "algorithms/unsupervised/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/dbscan",
+      "to": "algorithms/unsupervised/kmeans",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/dbscan",
+      "to": "algorithms/unsupervised/hierarchical-clustering",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/dbscan",
+      "to": "algorithms/unsupervised/pca",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/hierarchical-clustering",
+      "to": "algorithms/unsupervised/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/hierarchical-clustering",
+      "to": "algorithms/unsupervised/kmeans",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/hierarchical-clustering",
+      "to": "algorithms/unsupervised/dbscan",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/hierarchical-clustering",
+      "to": "algorithms/unsupervised/pca",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/index",
+      "to": "algorithms/unsupervised/kmeans",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/index",
+      "to": "algorithms/unsupervised/hierarchical-clustering",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/index",
+      "to": "algorithms/unsupervised/dbscan",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/index",
+      "to": "algorithms/unsupervised/pca",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/index",
+      "to": "algorithms/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/index",
+      "to": "problem-space/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/kmeans",
+      "to": "algorithms/unsupervised/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/kmeans",
+      "to": "algorithms/unsupervised/hierarchical-clustering",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/kmeans",
+      "to": "algorithms/unsupervised/dbscan",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/kmeans",
+      "to": "algorithms/unsupervised/pca",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/pca",
+      "to": "algorithms/unsupervised/index",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/pca",
+      "to": "algorithms/unsupervised/kmeans",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/pca",
+      "to": "algorithms/unsupervised/hierarchical-clustering",
+      "rel": "links_to"
+    },
+    {
+      "from": "algorithms/unsupervised/pca",
+      "to": "algorithms/unsupervised/dbscan",
+      "rel": "links_to"
+    },
+    {
       "from": "contribute/contributor-roles",
       "to": "decision-protocols/model-routing",
       "rel": "links_to"

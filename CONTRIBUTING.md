@@ -75,7 +75,7 @@ notes: >-
 
 ## 3. Repository and site linking
 
-- MkDocs **publishes only** pages under `docs/`. For paths like `examples/`, use absolute Markdown links built from **`repo_url` + `blob/main/...`** (set `repo_url` in `mkdocs.yml`; replace `your-org/MethodSpace` with the real repo).  
+- MkDocs **publishes only** pages under `docs/`. For paths like `examples/`, use absolute Markdown links built from **`repo_url` + `blob/main/...`** (set `repo_url` in `mkdocs.yml`; replace `KiventYip/MethodSpace` with the real repo).  
 - Each `examples/<name>/README.md` should open with a short table: **linked doc paths**, **problem-space tags**, **engineering constraints**, **failure-mode checklist**, plus contributor **`role`** and example **`type`** (e.g. `benchmark`).
 
 ---

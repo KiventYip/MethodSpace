@@ -1,7 +1,7 @@
 site_name: MethodSpace
 site_description: Problem-first atlas of ML methods with executable evidence hooks
-site_url: https://your-org.github.io/MethodSpace/
-repo_url: https://github.com/your-org/MethodSpace
+site_url: https://kiventyip.github.io/MethodSpace/
+repo_url: https://github.com/KiventYip/MethodSpace
 repo_name: MethodSpace
 edit_uri: edit/main/docs/
 
@@ -69,6 +69,41 @@ markdown_extensions:
 
 nav:
   - Home: index.md
+  - Algorithms:
+      - algorithms/index.md
+      - Classical machine learning:
+          - Overview: algorithms/classical/index.md
+          - Linear regression: algorithms/classical/linear-regression.md
+          - Logistic regression: algorithms/classical/logistic-regression.md
+          - Decision tree: algorithms/classical/decision-tree.md
+          - Random forest: algorithms/classical/random-forest.md
+          - Gradient boosting (GBDT / XGBoost): algorithms/classical/gradient-boosting.md
+          - Support vector machine: algorithms/classical/svm.md
+          - k-nearest neighbours: algorithms/classical/knn.md
+          - Naive Bayes: algorithms/classical/naive-bayes.md
+      - Deep learning:
+          - Overview: algorithms/deep-learning/index.md
+          - Multilayer perceptron: algorithms/deep-learning/mlp.md
+          - Convolutional neural network: algorithms/deep-learning/cnn.md
+          - Recurrent neural network: algorithms/deep-learning/rnn.md
+          - Transformer: algorithms/deep-learning/transformer.md
+          - Autoencoder: algorithms/deep-learning/autoencoder.md
+      - Graph neural networks:
+          - Overview: algorithms/graph-neural-networks/index.md
+          - Graph convolutional network (GCN): algorithms/graph-neural-networks/gcn.md
+          - Graph attention network (GAT): algorithms/graph-neural-networks/gat.md
+          - GraphSAGE: algorithms/graph-neural-networks/graphsage.md
+          - Graph isomorphism network (GIN): algorithms/graph-neural-networks/gin.md
+      - Unsupervised & representation learning:
+          - Overview: algorithms/unsupervised/index.md
+          - k-means: algorithms/unsupervised/kmeans.md
+          - Hierarchical clustering: algorithms/unsupervised/hierarchical-clustering.md
+          - DBSCAN: algorithms/unsupervised/dbscan.md
+          - Principal component analysis: algorithms/unsupervised/pca.md
+      - Reinforcement learning:
+          - Overview: algorithms/reinforcement-learning/index.md
+          - Deep Q-network (DQN): algorithms/reinforcement-learning/dqn.md
+          - Proximal policy optimisation (PPO): algorithms/reinforcement-learning/ppo.md
   - Problem space:
       - problem-space/index.md
       - Small-data learning:

@@ -18,4 +18,4 @@ This section states MethodSpace’s editorial stance, reader assumptions, and ex
 
 - [Home](../index.md)  
 - [Contributor roles (canonical)](../contribute/contributor-roles.md)  
-- [CONTRIBUTING](https://github.com/your-org/MethodSpace/blob/main/CONTRIBUTING.md)
+- [CONTRIBUTING](https://github.com/KiventYip/MethodSpace/blob/main/CONTRIBUTING.md)

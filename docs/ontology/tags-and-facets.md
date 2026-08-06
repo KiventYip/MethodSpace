@@ -19,5 +19,5 @@ Each page’s `tags` array uses **kebab-case** so exports stay aligned with down
 ## See also
 
 - [Conceptual map](conceptual-map.md)  
-- [CONTRIBUTING](https://github.com/your-org/MethodSpace/blob/main/CONTRIBUTING.md)  
+- [CONTRIBUTING](https://github.com/KiventYip/MethodSpace/blob/main/CONTRIBUTING.md)  
 - [Failure-case index](../failure-cases/index.md)

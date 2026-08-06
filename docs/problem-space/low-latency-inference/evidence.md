@@ -15,10 +15,9 @@ evidence_links:
 
 # Executable evidence (low-latency-inference)
 
-- Repository [xamples/](https://github.com/your-org/MethodSpace/tree/main/examples)  
-- [enchmarks/](https://github.com/your-org/MethodSpace/tree/main/benchmarks)  
-- [xperiments/](https://github.com/your-org/MethodSpace/tree/main/experiments)  
-- [
-otebooks/](https://github.com/your-org/MethodSpace/tree/main/notebooks)
+- Repository [examples/](https://github.com/KiventYip/MethodSpace/tree/main/examples)  
+- [benchmarks/](https://github.com/KiventYip/MethodSpace/tree/main/benchmarks)  
+- [experiments/](https://github.com/KiventYip/MethodSpace/tree/main/experiments)  
+- [notebooks/](https://github.com/KiventYip/MethodSpace/tree/main/notebooks)
 
 Concrete paths are cited under executable validation on each problem [overview](index.md).

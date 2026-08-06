@@ -16,9 +16,7 @@ MethodSpace is a **hybrid knowledge base and executable engineering lab**. The n
 | Track | Entry | Purpose |
 |------|-------|---------|
 | Reading & decisions | Problem space → evidence hub | Stabilise the formulation and data geometry first, narrow the candidate set, then use executable evidence and failure regions to exclude weak options |
-| Executable checks | Repository [`examples/`](https://github.com/your-org/MethodSpace/tree/main/examples) | Every example README foregrounds **scope and limits**, not only shell commands |
-
-Before publishing, replace `your-org/MethodSpace` in links with your GitHub organisation and repository name so it matches `repo_url` in `mkdocs.yml`.
+| Executable checks | Repository [`examples/`](https://github.com/KiventYip/MethodSpace/tree/main/examples) | Every example README foregrounds **scope and limits**, not only shell commands |
 
 ## Suggested reading order
 

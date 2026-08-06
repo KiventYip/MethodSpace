@@ -43,7 +43,7 @@ For symmetry and locality priors, see [Invariances & representation](invariances
 
 - Validate **graph construction first**; shallow GNNs with regularisation often outperform indiscriminately deep stacks.
 
-**Executable validation:** [examples/gnn-molecular-property](https://github.com/your-org/MethodSpace/tree/main/examples/gnn-molecular-property)
+**Executable validation:** [examples/gnn-molecular-property](https://github.com/KiventYip/MethodSpace/tree/main/examples/gnn-molecular-property)
 
 ## See also
 

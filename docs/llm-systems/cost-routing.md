@@ -10,7 +10,7 @@ tags: [llm, cost]
 - Route traffic across **small / medium / large** model tiers using difficulty, confidence, or task type.  
 - Evaluation must track **quality, dollar cost, and tail latency** jointly.
 
-**Executable validation:** [examples/llm-cost-routing-sim](https://github.com/your-org/MethodSpace/tree/main/examples/llm-cost-routing-sim)
+**Executable validation:** [examples/llm-cost-routing-sim](https://github.com/KiventYip/MethodSpace/tree/main/examples/llm-cost-routing-sim)
 
 ## See also
 

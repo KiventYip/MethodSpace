@@ -39,7 +39,7 @@ evidence_links: []
 ## Alternatives
 
 - With weak labels, move to **semi-supervised** learning or **discriminative representations + K-means**.  
-- For runnable baselines: follow [`CONTRIBUTING.md`](https://github.com/your-org/MethodSpace/blob/main/CONTRIBUTING.md) to add clustering-stability experiments under `examples/`; this repository currently emphasises documentation and checklists.
+- For runnable baselines: follow [`CONTRIBUTING.md`](https://github.com/KiventYip/MethodSpace/blob/main/CONTRIBUTING.md) to add clustering-stability experiments under `examples/`; this repository currently emphasises documentation and checklists.
 
 ## Related method pages
 
@@ -113,7 +113,7 @@ Regularisation, dimensionality reduction, simpler models, a locked-off evaluatio
 
 Strong classical ML baselines, ensembles, and more controllable families such as Bayesian linear models.
 
-**Runnable check**: [examples/svm-small-scientific](https://github.com/your-org/MethodSpace/tree/main/examples/svm-small-scientific)
+**Runnable check**: [examples/svm-small-scientific](https://github.com/KiventYip/MethodSpace/tree/main/examples/svm-small-scientific)
 
 ## Related method pages
 

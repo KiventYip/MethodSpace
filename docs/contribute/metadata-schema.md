@@ -40,5 +40,5 @@ CI runs `python scripts/export_knowledge_graph.py` before `mkdocs build`, emitti
 
 ## See also
 
-- [CONTRIBUTING](https://github.com/your-org/MethodSpace/blob/main/CONTRIBUTING.md)  
+- [CONTRIBUTING](https://github.com/KiventYip/MethodSpace/blob/main/CONTRIBUTING.md)  
 - [Ontology (reader view)](../philosophy/ontology.md)

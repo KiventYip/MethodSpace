@@ -6,7 +6,7 @@ title: Benchmarks
 
 - Benchmark suites should report **latency percentiles, dollar cost, and robustness slices**, not only mean accuracy.  
 - Pair synthetic micro-benchmarks with **domain slices** that stress known failure regions.  
-- Repository entry point: [`benchmarks/`](https://github.com/your-org/MethodSpace/tree/main/benchmarks).
+- Repository entry point: [`benchmarks/`](https://github.com/KiventYip/MethodSpace/tree/main/benchmarks).
 
 ## See also
 

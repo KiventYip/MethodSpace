@@ -10,7 +10,7 @@ summary: Five contributor roles and their boundaries so problem, method, and eng
 
 # Contributor roles & responsibilities
 
-MethodSpace contributions must be **role-aware**: each author declares exactly **one** `role` in PRs and page metadata, and writes within that remit. Full YAML guidance lives in the repository root [**CONTRIBUTING.md**](https://github.com/your-org/MethodSpace/blob/main/CONTRIBUTING.md).
+MethodSpace contributions must be **role-aware**: each author declares exactly **one** `role` in PRs and page metadata, and writes within that remit. Full YAML guidance lives in the repository root [**CONTRIBUTING.md**](https://github.com/KiventYip/MethodSpace/blob/main/CONTRIBUTING.md).
 
 ## Role overview
 

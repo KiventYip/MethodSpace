@@ -82,10 +82,10 @@ evidence_links:
 
 # Executable evidence ({slug})
 
-- Repository [`examples/`](https://github.com/your-org/MethodSpace/tree/main/examples)  
-- [`benchmarks/`](https://github.com/your-org/MethodSpace/tree/main/benchmarks)  
-- [`experiments/`](https://github.com/your-org/MethodSpace/tree/main/experiments)  
-- [`notebooks/`](https://github.com/your-org/MethodSpace/tree/main/notebooks)
+- Repository [`examples/`](https://github.com/KiventYip/MethodSpace/tree/main/examples)  
+- [`benchmarks/`](https://github.com/KiventYip/MethodSpace/tree/main/benchmarks)  
+- [`experiments/`](https://github.com/KiventYip/MethodSpace/tree/main/experiments)  
+- [`notebooks/`](https://github.com/KiventYip/MethodSpace/tree/main/notebooks)
 
 Concrete paths follow each problem [overview](index.md) under “Executable validation.”
 """

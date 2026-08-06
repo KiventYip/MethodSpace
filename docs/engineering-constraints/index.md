@@ -23,4 +23,4 @@ We spell out **latency, cost, GPU memory, data scale, compliance, and interpreta
 - [Validation loop](../validation/index.md)  
 - [Decision protocols](../decision-protocols/index.md)  
 - [Low-latency inference (problem space)](../problem-space/low-latency-inference/index.md)  
-- [benchmarks/latency-pipeline](https://github.com/your-org/MethodSpace/tree/main/benchmarks/latency-pipeline)
+- [benchmarks/latency-pipeline](https://github.com/KiventYip/MethodSpace/tree/main/benchmarks/latency-pipeline)

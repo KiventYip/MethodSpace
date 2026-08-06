@@ -45,7 +45,7 @@ evidence_links: []
 
 - Establish a **strong classical baseline** first, then justify whether deep models yield genuine gains under **covariate shift**; encoding domain knowledge in features routinely beats blindly scaling model capacity.
 
-**Executable validation:** [examples/svm-small-scientific](https://github.com/your-org/MethodSpace/tree/main/examples/svm-small-scientific)
+**Executable validation:** [examples/svm-small-scientific](https://github.com/KiventYip/MethodSpace/tree/main/examples/svm-small-scientific)
 
 ## See also
 

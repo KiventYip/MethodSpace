@@ -23,7 +23,7 @@ Distributed tracing, quantile dashboards, and structured load tests.
 
 Warm-up pools, rate limiting, fast/slow path separation, and hard caps on batching heuristics.
 
-**Executable validation:** [benchmarks/latency-pipeline](https://github.com/your-org/MethodSpace/tree/main/benchmarks/latency-pipeline)
+**Executable validation:** [benchmarks/latency-pipeline](https://github.com/KiventYip/MethodSpace/tree/main/benchmarks/latency-pipeline)
 
 ## See also
 

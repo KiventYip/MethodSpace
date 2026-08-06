@@ -44,7 +44,7 @@ See [`examples/`](examples/); each `README.md` states **problem fit, data assump
 
 ### Links between docs and the repo
 
-- Links from docs into source use `repo_url` in `mkdocs.yml` (placeholder `your-org/MethodSpace`—replace with your org and repo before publishing).
+- Links from docs into source use `repo_url` in `mkdocs.yml`, pointing at `KiventYip/MethodSpace`.
 
 ## Repository layout
 

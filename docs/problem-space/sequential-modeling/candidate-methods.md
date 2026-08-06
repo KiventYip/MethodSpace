@@ -217,7 +217,7 @@ Versus DQN: PPO/SAC are more common for continuous control.
 
 **Typical comparisons:** [RNN](candidate-methods.md#rnn), [CNN](../low-latency-inference/candidate-methods.md#cnn), [XGBoost](../small-data-learning/candidate-methods.md#xgboost) (tabular).
 
-**Executable reference:** [examples/transformer_vs_xgboost_tabular](https://github.com/your-org/MethodSpace/tree/main/examples/transformer_vs_xgboost_tabular)
+**Executable reference:** [examples/transformer_vs_xgboost_tabular](https://github.com/KiventYip/MethodSpace/tree/main/examples/transformer_vs_xgboost_tabular)
 
 ### See also
 

@@ -62,7 +62,7 @@ Texture bias under distribution shift, adversarial patches, **small-data overfit
 | Often more data-efficient than fully connected stacks | Requires GPU capacity and augmentation engineering |
 | Serving latency often beats similarly expressive Transformers | Large architecture search and tuning surface |
 
-**Runnable check:** [examples/cnn_vs_mlp_image](https://github.com/your-org/MethodSpace/tree/main/examples/cnn_vs_mlp_image)
+**Runnable check:** [examples/cnn_vs_mlp_image](https://github.com/KiventYip/MethodSpace/tree/main/examples/cnn_vs_mlp_image)
 
 ## See also
 

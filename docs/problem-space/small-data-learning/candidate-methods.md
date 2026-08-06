@@ -382,7 +382,7 @@ Assumes a **low-dimensional manifold** supports the data; the network family def
 
 
 
-**Runnable baselines**: [examples/transformer_vs_xgboost_tabular](https://github.com/your-org/MethodSpace/tree/main/examples/transformer_vs_xgboost_tabular), [examples/svm_vs_xgboost_small_data](https://github.com/your-org/MethodSpace/tree/main/examples/svm_vs_xgboost_small_data)
+**Runnable baselines**: [examples/transformer_vs_xgboost_tabular](https://github.com/KiventYip/MethodSpace/tree/main/examples/transformer_vs_xgboost_tabular), [examples/svm_vs_xgboost_small_data](https://github.com/KiventYip/MethodSpace/tree/main/examples/svm_vs_xgboost_small_data)
 
 
 
@@ -564,7 +564,7 @@ See [clustering instability](failure-regions.md#clustering-instability).
 
 
 
-**Runnable baselines**: follow [`CONTRIBUTING.md`](https://github.com/your-org/MethodSpace/blob/main/CONTRIBUTING.md) to add clustering-stability experiments under `examples/`; this repository currently emphasises documentation and checklists.
+**Runnable baselines**: follow [`CONTRIBUTING.md`](https://github.com/KiventYip/MethodSpace/blob/main/CONTRIBUTING.md) to add clustering-stability experiments under `examples/`; this repository currently emphasises documentation and checklists.
 
 
 
@@ -1000,7 +1000,7 @@ See [clustering instability](failure-regions.md#clustering-instability).
 
 
 
-**Runnable baseline**: [examples/cnn_vs_mlp_image](https://github.com/your-org/MethodSpace/tree/main/examples/cnn_vs_mlp_image) (flattened-image comparison)
+**Runnable baseline**: [examples/cnn_vs_mlp_image](https://github.com/KiventYip/MethodSpace/tree/main/examples/cnn_vs_mlp_image) (flattened-image comparison)
 
 
 
@@ -1285,7 +1285,7 @@ Logistic regression is **discriminative**; see [logistic regression](#logistic-r
 
 
 
-**Runnable baseline**: [examples/svm_vs_xgboost_small_data](https://github.com/your-org/MethodSpace/tree/main/examples/svm_vs_xgboost_small_data) (random forest can be added as a third branch)
+**Runnable baseline**: [examples/svm_vs_xgboost_small_data](https://github.com/KiventYip/MethodSpace/tree/main/examples/svm_vs_xgboost_small_data) (random forest can be added as a third branch)
 
 
 
@@ -1415,7 +1415,7 @@ Logistic regression is **discriminative**; see [logistic regression](#logistic-r
 
 
 
-**Runnable baselines**: [examples/svm_vs_xgboost_small_data](https://github.com/your-org/MethodSpace/tree/main/examples/svm_vs_xgboost_small_data), [examples/svm-small-scientific](https://github.com/your-org/MethodSpace/tree/main/examples/svm-small-scientific)
+**Runnable baselines**: [examples/svm_vs_xgboost_small_data](https://github.com/KiventYip/MethodSpace/tree/main/examples/svm_vs_xgboost_small_data), [examples/svm-small-scientific](https://github.com/KiventYip/MethodSpace/tree/main/examples/svm-small-scientific)
 
 
 
@@ -1544,7 +1544,7 @@ On tabular data, commonly compared with **linear models, random forests, and sha
 
 
 
-**Runnable check**: [examples/tabular-transformer-vs-xgboost](https://github.com/your-org/MethodSpace/tree/main/examples/tabular-transformer-vs-xgboost)
+**Runnable check**: [examples/tabular-transformer-vs-xgboost](https://github.com/KiventYip/MethodSpace/tree/main/examples/tabular-transformer-vs-xgboost)
 
 
 
@@ -1558,7 +1558,7 @@ On tabular data, commonly compared with **linear models, random forests, and sha
 
 - [Small-data learning](index.md)  
 
-- [Tabular comparison example (repository)](https://github.com/your-org/MethodSpace/tree/main/examples/tabular-transformer-vs-xgboost)  
+- [Tabular comparison example (repository)](https://github.com/KiventYip/MethodSpace/tree/main/examples/tabular-transformer-vs-xgboost)  
 
-- [transformer_vs_xgboost_tabular (repository)](https://github.com/your-org/MethodSpace/tree/main/examples/transformer_vs_xgboost_tabular)
+- [transformer_vs_xgboost_tabular (repository)](https://github.com/KiventYip/MethodSpace/tree/main/examples/transformer_vs_xgboost_tabular)
 

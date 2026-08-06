@@ -17,5 +17,5 @@ Contributions should stay **role-aware**, **evidence-backed**, and aligned with 
 
 ## See also
 
-- [CONTRIBUTING](https://github.com/your-org/MethodSpace/blob/main/CONTRIBUTING.md)  
+- [CONTRIBUTING](https://github.com/KiventYip/MethodSpace/blob/main/CONTRIBUTING.md)  
 - [Evidence hub](../evidence/index.md)

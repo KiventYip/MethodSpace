@@ -34,7 +34,7 @@ Limit depth, add residuals, use more expressive message functions, subgraph pool
 
 Shallow GNNs paired with hand-crafted descriptors and tree models, or specialised architectures that encode geometry or symmetry priors.
 
-**Runnable check**: [examples/gnn-molecular-property](https://github.com/your-org/MethodSpace/tree/main/examples/gnn-molecular-property)
+**Runnable check**: [examples/gnn-molecular-property](https://github.com/KiventYip/MethodSpace/tree/main/examples/gnn-molecular-property)
 
 ## Related method pages
 

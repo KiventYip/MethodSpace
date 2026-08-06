@@ -17,7 +17,7 @@ Run controlled comparisons among **tree ensembles**, **SVM / linear models**, an
 
 End-to-end huge models on minuscule high-dimensional raw inputs; claims of generalisation **without** grouped cross-validation.
 
-**Executable validation:** [examples/svm-small-scientific](https://github.com/your-org/MethodSpace/tree/main/examples/svm-small-scientific)
+**Executable validation:** [examples/svm-small-scientific](https://github.com/KiventYip/MethodSpace/tree/main/examples/svm-small-scientific)
 
 ## See also
 

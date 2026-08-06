@@ -55,7 +55,7 @@ GNNs keep explicit relational structure and are often more parameter-efficient o
 
     When the task is essentially IID tabular learning, or when graphs are unreliable post-hoc artefacts, do not reach for a heavy GNN first.
 
-**Runnable check:** [examples/gnn-molecular-property](https://github.com/your-org/MethodSpace/tree/main/examples/gnn-molecular-property)
+**Runnable check:** [examples/gnn-molecular-property](https://github.com/KiventYip/MethodSpace/tree/main/examples/gnn-molecular-property)
 
 ## See also
 

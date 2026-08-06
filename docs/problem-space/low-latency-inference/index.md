@@ -39,7 +39,7 @@ evidence_links: []
 
 - Optimise **tail latency**, not averages alone; move heavy computation off the online critical path.
 
-**Executable validation:** [benchmarks/latency-pipeline](https://github.com/your-org/MethodSpace/tree/main/benchmarks/latency-pipeline)
+**Executable validation:** [benchmarks/latency-pipeline](https://github.com/KiventYip/MethodSpace/tree/main/benchmarks/latency-pipeline)
 
 ## See also
 

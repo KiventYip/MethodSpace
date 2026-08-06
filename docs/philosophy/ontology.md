@@ -13,7 +13,7 @@ MethodSpace treats **problem structures, data regimes, engineering constraints, 
 - **EngineeringConstraint** — GPU budgets, latency targets, regulatory compliance, grouped validation requirements.  
 - **FailureMode** — over-smoothing, hallucination, retrieval–generation mismatch, group leakage, and related pathologies.
 
-Machine-readable exports (`ontology.json`, `edges.json`) are generated at the repository root—see [`ontology/schema.md`](https://github.com/your-org/MethodSpace/blob/main/ontology/schema.md). Tag hygiene for contributors is described in the [metadata schema](../contribute/metadata-schema.md).
+Machine-readable exports (`ontology.json`, `edges.json`) are generated at the repository root—see [`ontology/schema.md`](https://github.com/KiventYip/MethodSpace/blob/main/ontology/schema.md). Tag hygiene for contributors is described in the [metadata schema](../contribute/metadata-schema.md).
 
 ## See also
 

@@ -67,9 +67,9 @@ def classify(title: str) -> str | None:
 
 def extract_evidence_links(body: str) -> list[str]:
     out: list[str] = []
-    for m in re.finditer(r"github\.com/your-org/MethodSpace/tree/main/(examples/[^)\s]+)", body):
+    for m in re.finditer(r"github\.com/KiventYip/MethodSpace/tree/main/(examples/[^)\s]+)", body):
         out.append(m.group(1).rstrip("/"))
-    for m in re.finditer(r"github\.com/your-org/MethodSpace/tree/main/(benchmarks/[^)\s]+)", body):
+    for m in re.finditer(r"github\.com/KiventYip/MethodSpace/tree/main/(benchmarks/[^)\s]+)", body):
         out.append(m.group(1).rstrip("/"))
     return sorted(set(out))
 
@@ -169,7 +169,7 @@ def main() -> None:
                 evf,
                 ev_inner,
                 "Executable evidence",
-                "\n".join(f"- [`{x}`](https://github.com/your-org/MethodSpace/tree/main/{x})" for x in evidence),
+                "\n".join(f"- [`{x}`](https://github.com/KiventYip/MethodSpace/tree/main/{x})" for x in evidence),
             )
 
         ptr = (
